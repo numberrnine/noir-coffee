@@ -1,0 +1,201 @@
+.header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: var(--z-header);
+  background-color: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-4);
+  height: var(--header-height);
+  padding-inline: var(--container-pad);
+  max-width: var(--container-max);
+  margin-inline: auto;
+}
+
+.brand {
+  font-family: var(--font-serif);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  letter-spacing: var(--ls-wider);
+}
+
+.nav {
+  display: none;
+  gap: var(--space-5);
+  justify-self: center;
+}
+
+.navLink {
+  position: relative;
+  font-size: var(--fs-sm);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding-block: var(--space-2);
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.navLink:hover,
+.navLink:focus-visible {
+  color: var(--text);
+}
+
+.navLinkActive {
+  color: var(--text);
+}
+
+.navLinkActive::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: var(--accent);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  justify-self: end;
+}
+
+/* ---------- LangSwitcher ---------- */
+:global(.lang-switcher) {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+:global(.lang-switcher__item) {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+:global(.lang-switcher__sep) {
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+
+:global(.lang-switcher__btn) {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--ls-widest);
+  padding: var(--space-1) var(--space-1);
+  color: var(--text-muted);
+  min-height: 32px;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+:global(.lang-switcher__btn:hover),
+:global(.lang-switcher__btn:focus-visible) {
+  color: var(--text);
+}
+
+:global(.lang-switcher__btn.is-active) {
+  color: var(--text);
+}
+
+:global(.lang-switcher__btn.is-active)::after {
+  content: '';
+  display: block;
+  height: 1px;
+  margin-top: 2px;
+  background-color: var(--accent);
+}
+
+/* ---------- Burger ---------- */
+.burger {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--border);
+}
+
+.burgerLine {
+  display: block;
+  width: 18px;
+  height: 1px;
+  margin-inline: auto;
+  background-color: var(--text);
+}
+
+/* ---------- Mobile nav ---------- */
+.mobileNav {
+  position: fixed;
+  inset: var(--header-height) 0 0 0;
+  background-color: var(--bg);
+  border-top: 1px solid var(--border);
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform var(--duration-base) var(--ease-out),
+    opacity var(--duration-base) var(--ease-standard);
+  z-index: var(--z-overlay);
+  overflow-y: auto;
+}
+
+.mobileNavOpen {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobileList {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-6) var(--container-pad) var(--space-9);
+}
+
+.mobileLink {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-4);
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-serif);
+  font-size: var(--fs-2xl);
+  line-height: var(--lh-tight);
+  color: var(--text-muted);
+}
+
+.mobileLinkActive {
+  color: var(--text);
+}
+
+.mobileIndex {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--ls-widest);
+  color: var(--text-dim);
+}
+
+@media (min-width: 768px) {
+  .nav {
+    display: flex;
+  }
+
+  .burger {
+    display: none;
+  }
+
+  .mobileNav {
+    display: none;
+  }
+}
