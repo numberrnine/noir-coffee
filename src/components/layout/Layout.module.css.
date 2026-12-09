@@ -1,0 +1,39 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+.main {
+  flex: 1;
+  padding-top: var(--header-height);
+}
+
+/* ---------- PageTitle (глобальный слой, используется <PageTitle/>) ---------- */
+:global(.page-title) {
+  display: grid;
+  gap: var(--space-4);
+  padding-block: var(--space-8) var(--space-6);
+  border-bottom: 1px solid var(--border);
+}
+
+:global(.page-title__lead) {
+  max-width: 42ch;
+}
+
+@media (min-width: 768px) {
+  :global(.page-title) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 28ch);
+    align-items: end;
+    gap: var(--space-6);
+    padding-block: var(--space-9) var(--space-7);
+  }
+
+  :global(.page-title__lead) {
+    justify-self: end;
+    text-align: right;
+  }
+}
