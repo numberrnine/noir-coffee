@@ -2,39 +2,17 @@ import { useLanguage } from '../features/i18n/index.js'
 import PageTitle from '../components/ui/PageTitle.jsx'
 import { contacts } from '../data/contacts.js'
 import styles from './pages.module.css'
-
-export default function Contacts() {
-  const { t } = useLanguage()
-
-  const rows = [
-    { labelKey: 'contacts.addressTitle', value: contacts.address },
-    { labelKey: 'contacts.hoursTitle', value: contacts.hours },
-    { labelKey: 'contacts.phoneTitle', value: contacts.phone, href: `tel:${contacts.phone.replace(/[^+\d]/g, '')}` },
-    { labelKey: 'contacts.emailTitle', value: contacts.email, href: `mailto:${contacts.email}` },
-  ]
-
-  return (
-    <div className={`container ${styles.page}`}>
-      <PageTitle
-        eyebrow="NOIR"
-        title={t('contacts.title')}
-        lead={t('contacts.subtitle')}
-      />
-
-      <div className={styles.contactsGrid}>
-        {rows.map((row) => (
-          <div key={row.labelKey} className={styles.contactRow}>
-            <span className={styles.contactLabel}>{t(row.labelKey)}</span>
-            {row.href ? (
-              <a href={row.href} className={styles.contactValue}>{row.value}</a>
-            ) : (
-              <span className={styles.contactValue}>{row.value}</span>
-            )}
-          </div>
-        ))}
-      </div>
-
-      <p className={styles.contactsDisclaimer}>{t('contacts.disclaimer')}</p>
-    </div>
-  )
+export default function Contacts(){
+ const {t,lang}=useLanguage(),ru=lang==='ru'
+ const rows=[{label:t('contacts.addressTitle'),value:contacts.address},{label:t('contacts.hoursTitle'),value:contacts.hours},{label:t('contacts.phoneTitle'),value:contacts.phone},{label:t('contacts.emailTitle'),value:contacts.email}]
+ return <div className={'container '+styles.page+' '+styles.contactsPage}>
+  <div className={styles.pageMasthead}><span className="eyebrow">NOIR / FIND US</span><span className="mono">04 — CONTACTS</span></div>
+  <PageTitle eyebrow="" title={t('contacts.title')} lead={t('contacts.subtitle')}/>
+  <div className={styles.contactsLayout}>
+   <div className={styles.contactsIntro}><span className="eyebrow">{ru?'БУДЕМ РАДЫ ВСТРЕЧЕ':'WE WOULD LOVE TO MEET'}</span><h2>{ru?'Ваш следующий кофейный момент начинается здесь.':'Your next coffee moment starts here.'}</h2><p>{ru?'NOIR — вымышленная кофейня. Контактные данные ниже приведены исключительно как демонстрационные примеры.':'NOIR is a fictional coffee shop. The contact details below are demonstration placeholders only.'}</p></div>
+   <div className={styles.contactsDetails}>{rows.map(row=><div key={row.label} className={styles.contactRow}><span className={styles.contactLabel}>{row.label}</span><span className={styles.contactValue}>{row.value}</span></div>)}</div>
+  </div>
+  <div className={styles.mapPanel}><div className={styles.mapPattern}></div><div className={styles.mapLabel}><span className="eyebrow">{ru?'ЛОКАЦИЯ / ДЕМО':'LOCATION / DEMO'}</span><h3>NOIR</h3><p>{ru?'Здесь будет карта после подтверждения реального адреса.':'A map can be added once a real address is confirmed.'}</p></div><span className={styles.mapCoordinates}>NOT A REAL LOCATION / CONCEPT ONLY</span></div>
+  <p className={styles.contactsDisclaimer}>{t('contacts.disclaimer')}</p>
+ </div>
 }
