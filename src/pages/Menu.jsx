@@ -4,6 +4,16 @@ import PageTitle from '../components/ui/PageTitle.jsx'
 import { categories, menuItems } from '../data/menu.js'
 import styles from './pages.module.css'
 
+const categoryImages = {
+  espressoBar: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=85',
+  signature: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1000&q=85',
+  coldBrew: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1000&q=85',
+  matchaTea: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1000&q=85',
+  desserts: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85',
+  bakery: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85',
+  breakfast: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1000&q=85',
+}
+
 const productImages = {
   espresso: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1000&q=85',
   filter: 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85',
@@ -54,7 +64,7 @@ export default function Menu() {
           {filtered.map((item) => (
             <li key={item.id} className={styles.menuCard}>
               <div className={styles.menuCardImage}>
-                <img src={productImages[item.id]} alt={t(item.nameKey)} loading="lazy" />
+                <img src={productImages[item.id] || categoryImages[item.category]} alt={t(item.nameKey)} loading="lazy" />
                 {item.featured && <span className={styles.signatureTag}>SIGNATURE</span>}
               </div>
               <div className={styles.menuCardMeta}>
