@@ -1,4 +1,5 @@
 import { useLanguage } from '../features/i18n/index.js'
+import PageMeta from '../components/ui/PageMeta.jsx'
 import PageTitle from '../components/ui/PageTitle.jsx'
 import { contacts } from '../data/contacts.js'
 import styles from './pages.module.css'
@@ -6,6 +7,7 @@ export default function Contacts(){
  const {t,lang}=useLanguage(),ru=lang==='ru'
  const rows=[{label:t('contacts.addressTitle'),value:contacts.address},{label:t('contacts.hoursTitle'),value:contacts.hours},{label:t('contacts.phoneTitle'),value:contacts.phone},{label:t('contacts.emailTitle'),value:contacts.email}]
  return <div className={'container '+styles.page+' '+styles.contactsPage}>
+  <PageMeta title={ru?'Контакты':'Contacts'} description={ru?'Демонстрационные контактные данные концептуальной кофейни NOIR.':'Demonstration contact details for the fictional NOIR coffee shop.'}/>
   <div className={styles.pageMasthead}><span className="eyebrow">NOIR / FIND US</span><span className="mono">04 — CONTACTS</span></div>
   <PageTitle eyebrow="" title={t('contacts.title')} lead={t('contacts.subtitle')}/>
   <div className={styles.contactsLayout}>
