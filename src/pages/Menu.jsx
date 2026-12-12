@@ -7,53 +7,23 @@ import styles from './pages.module.css'
 export default function Menu() {
   const { t, lang } = useLanguage()
   const [active, setActive] = useState('all')
-  const filtered = useMemo(
-    () => (active === 'all' ? menuItems : menuItems.filter((item) => item.category === active)),
-    [active]
-  )
-
+  const filtered = useMemo(() => active === 'all' ? menuItems : menuItems.filter((item) => item.category === active), [active])
+  const ru = lang === 'ru'
   return (
-    <div className={`container ${styles.page} ${styles.menuPage}`}>
-      <div className={styles.menuIntro}>
-        <div>
-          <span className="eyebrow">NOIR / MENU</span>
-          <PageTitle eyebrow="" title={t('menu.title')} lead={t('menu.subtitle')} />
-        </div>
-        <p className={styles.breakfastNote}>{lang === 'ru' ? 'Завтраки подаются до 15:00' : 'Breakfast served until 3 PM'}</p>
+    <div className={'container ' + styles.page + ' ' + styles.menuPage}>
+      <div className={styles.menuHero}>
+        <span className="eyebrow">NOIR / MENU</span>
+        <div className={styles.menuHeroBottom}><PageTitle eyebrow="" title={t('menu.title')} lead={t('menu.subtitle')}/><p className={styles.menuHeroNote}>{ru?'Кофе, авторские напитки и то, что хочется оставить на десерт.':'Coffee, signature drinks and something to save room for.'}</p></div>
+        <div className={styles.menuMeta}><span className="mono">07 CATEGORIES</span><span className="mono">{String(menuItems.length).padStart(2,'0')} {ru?'ПОЗИЦИЙ':'ITEMS'}</span><span className="mono">{ru?'ЗАВТРАКИ ДО 15:00':'BREAKFAST UNTIL 3 PM'}</span></div>
       </div>
-
-      <div className={styles.filters} role="group" aria-label={t('menu.title')}>
-        {categories.map((category) => (
-          <button key={category} type="button" aria-pressed={active === category}
-            className={`${styles.filterBtn}${active === category ? ` ${styles.filterBtnActive}` : ''}`}
-            onClick={() => setActive(category)}>
-            {categoryLabels[category][lang]}
-          </button>
-        ))}
-      </div>
-
-      <ul className={styles.menuGrid}>
-        {filtered.map((item) => (
-          <li key={item.id} className={styles.menuCard}>
-            <div className={styles.menuCardImage}>
-              {item.image ? <img src={item.image} alt={item.name[lang]} loading="lazy" /> : (
-                <div className={styles.productPlaceholder} role="img" aria-label={lang === 'ru' ? `Фотография ${item.name.ru} будет добавлена` : `Photo of ${item.name.en} coming soon`}>
-                  <span className={styles.placeholderBrand}>NOIR</span>
-                  <span className={styles.placeholderName}>{item.name[lang]}</span>
-                  <span className={styles.placeholderNote}>PHOTO / {item.index}</span>
-                </div>
-              )}
-              {item.featured && <span className={styles.signatureTag}>SIGNATURE</span>}
-            </div>
-            <div className={styles.menuCardMeta}>
-              <span className={styles.menuIndex}>{item.index}</span>
-              <span className={styles.menuName}>{item.name[lang]}</span>
-              <span className={styles.menuPrice}>{item.price}</span>
-            </div>
-            <p className={styles.menuDesc}>{item.description[lang]}</p>
-          </li>
-        ))}
-      </ul>
+      <div className={styles.menuToolbar}><span className="eyebrow">{ru?'ПОЗИЦИИ МЕНЮ':'MENU SELECTION'}</span><div className={styles.filters} role="group" aria-label={t('menu.title')}>
+        {categories.map(category=><button key={category} type="button" aria-pressed={active===category} className={styles.filterBtn + (active===category?' '+styles.filterBtnActive:'')} onClick={()=>setActive(category)}>{categoryLabels[category][lang]}</button>)}
+      </div></div>
+      <ul className={styles.menuGrid}>{filtered.map(item=><li key={item.id} className={styles.menuCard}>
+        <div className={styles.menuCardImage}>{item.image?<img src={item.image} alt={item.name[lang]} loading="lazy"/>:<div className={styles.productPlaceholder} role="img" aria-label={(ru?'Фотография ':'Photo of ')+item.name[lang]+(ru?' будет добавлена':' coming soon')}><span className={styles.placeholderBrand}>NOIR / {item.index}</span><span className={styles.placeholderName}>{item.name[lang]}</span><span className={styles.placeholderNote}>{categoryLabels[item.category][lang]}</span></div>}{item.featured&&<span className={styles.signatureTag}>SIGNATURE</span>}</div>
+        <div className={styles.menuCardMeta}><span className={styles.menuIndex}>{item.index}</span><h3 className={styles.menuName}>{item.name[lang]}</h3><span className={styles.menuPrice}>{item.price==='···'?'—':item.price}</span></div><p className={styles.menuDesc}>{item.description[lang]}</p>
+      </li>)}</ul>
+      <p className={styles.menuDisclaimer}>{ru?'Концептуальное меню. Цены и составы не опубликованы; изображения продуктов будут добавлены после отдельной фотосъёмки.':'Concept menu. Prices and full ingredients are not published; product photography will be added after a dedicated shoot.'}</p>
     </div>
   )
 }
