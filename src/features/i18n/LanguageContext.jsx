@@ -62,9 +62,6 @@ export function LanguageProvider({ children }) {
     safeWriteLang(lang)
     document.documentElement.lang = lang
 
-    const meta = dictionaries[lang]?.meta
-    if (meta?.title) document.title = meta.title
-    if (meta?.description) syncMetaDescription(meta.description)
   }, [lang])
 
   const t = useCallback(
