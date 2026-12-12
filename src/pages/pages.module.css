@@ -495,3 +495,75 @@
 .placeholderNote { font:9px var(--font-mono); letter-spacing:.18em; color:var(--text-dim); }
 .menuCardImage .productPlaceholder { position:absolute; inset:0; }
 .signatureImage .productPlaceholder { position:absolute; inset:0; }
+
+
+/* ---------- NOIR Warm Luxury: approved visual test screen ---------- */
+.hero {
+  color: #30271f;
+  background: #e9dfd0;
+  padding-inline: clamp(22px, 5vw, 76px);
+  margin-inline: auto;
+  max-width: 1440px;
+}
+.heroTitle { color: #30271f; }
+.heroSub { color: #756657; }
+.heroMeta .eyebrow,
+.heroMeta .mono { color: #756657; }
+.heroVisual {
+  background: #b7a18a;
+  box-shadow: 0 24px 70px rgba(58, 42, 28, .14);
+}
+.heroVisual img {
+  filter: saturate(.88) sepia(.12) brightness(.9) contrast(.96);
+}
+.heroVisual::after {
+  background: linear-gradient(0deg, rgba(38, 27, 19, .28), transparent 34%);
+}
+.heroVisualNote { color: #fff8ee; }
+.scrollCue { color: #756657; }
+.scrollCue span { background: #a78661; }
+.heroActions :global(.btn) {
+  border-color: #9c8060;
+  color: #49382a;
+}
+.heroActions :global(.btn--solid) {
+  background: #49382a;
+  border-color: #49382a;
+  color: #f5eee4;
+}
+.heroActions :global(.btn:hover),
+.heroActions :global(.btn:focus-visible) {
+  border-color: #49382a;
+}
+.introGrid {
+  color: #30271f;
+  background: #f3ede3;
+  padding-inline: clamp(22px, 5vw, 76px);
+}
+.introTitle { color: #30271f; }
+.introText { color: #756657; }
+.pageSection {
+  color: #30271f;
+}
+.sectionHeading h2 { color: #30271f; }
+.textLink { color: #66503d; border-color: #b7a18a; }
+.signatureImage { background: #d7c8b5; }
+.productPlaceholder {
+  color: #655242;
+  background:
+    radial-gradient(ellipse at 70% 22%, rgba(255, 247, 232, .7), transparent 45%),
+    linear-gradient(145deg, #d9c8b3, #a98d70 72%);
+}
+.placeholderBrand, .placeholderName { color: #49382a; }
+.placeholderNote { color: #705b48; }
+
+@media (max-width: 767px) {
+  .hero {
+    padding-inline: var(--container-pad);
+    background: #e9dfd0;
+  }
+  .heroVisual {
+    box-shadow: 0 14px 36px rgba(58, 42, 28, .12);
+  }
+  .introGrid { padding-inline: var(--container-pad); }
+}
