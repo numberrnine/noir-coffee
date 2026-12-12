@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../features/i18n/index.js'
+import PageMeta from '../components/ui/PageMeta.jsx'
 import { menuItems } from '../data/menu.js'
 import styles from './pages.module.css'
 
@@ -27,6 +28,7 @@ export default function Home() {
   }
   return (
     <div className={styles.home}>
+      <PageMeta title={lang==='ru'?'Больше, чем просто кофе':'More than just coffee'} description={lang==='ru'?'NOIR — концепция современной specialty-кофейни с авторскими напитками, завтраками и десертами.':'NOIR is a contemporary specialty coffee shop concept with signature drinks, breakfast and desserts.'}/>
       <section className={styles.hero}>
         <div className={styles.heroCopy}>
           <div className={styles.heroMeta}><span className="eyebrow">{copy.kicker}</span><span className="mono">CHEBOKSARY / CONCEPT 01</span></div>
