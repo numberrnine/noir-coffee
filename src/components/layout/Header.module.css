@@ -221,3 +221,31 @@
 .mobileArrow { font: 14px var(--font-mono); color: var(--text-muted); }
 .mobileNavBottom { display: flex; justify-content: space-between; gap: 16px; padding-top: 18px; border-top: 1px solid var(--border-strong); font: 9px var(--font-mono); letter-spacing: .12em; color: var(--text-muted); }
 @media (min-width: 768px) { .mobileNav { display: none; } }
+
+
+/* Warm Luxury header and mobile navigation */
+.header {
+  background: rgba(41, 35, 30, .94);
+  border-bottom-color: rgba(232, 221, 203, .16);
+}
+.brand { color: #f3eadc; }
+.navLink { color: rgba(243, 234, 220, .66); }
+.navLink:hover, .navLink:focus-visible, .navLinkActive { color: #f3eadc; }
+.navLinkActive::after { background-color: #b8956d; }
+:global(.lang-switcher__btn) { color: rgba(243, 234, 220, .62); }
+:global(.lang-switcher__btn:hover),
+:global(.lang-switcher__btn:focus-visible),
+:global(.lang-switcher__btn.is-active) { color: #f3eadc; }
+:global(.lang-switcher__btn.is-active)::after { background: #b8956d; }
+.burgerLine { background-color: #f3eadc; }
+.mobileNav {
+  background-color: #29231e;
+  background-image: linear-gradient(rgba(41,35,30,.9), rgba(41,35,30,.96)), url('https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80');
+}
+.mobileNav::before { background: rgba(41, 35, 30, .42); }
+.mobileNavTop { border-bottom-color: rgba(232,221,203,.22); }
+.mobileBrand { color: #f3eadc; }
+.mobileLink { color: rgba(243,234,220,.72); }
+.mobileLinkActive { color: #fff8ee; }
+.mobileIndex, .mobileArrow, .mobileNavBottom { color: #c3aa8e; }
+.mobileNavBottom { border-top-color: rgba(232,221,203,.22); }
