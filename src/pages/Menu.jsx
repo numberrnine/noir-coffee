@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useLanguage } from '../features/i18n/index.js'
+import PageMeta from '../components/ui/PageMeta.jsx'
 import PageTitle from '../components/ui/PageTitle.jsx'
 import { categories, categoryLabels, menuItems } from '../data/menu.js'
 import styles from './pages.module.css'
@@ -11,6 +12,7 @@ export default function Menu() {
   const ru = lang === 'ru'
   return (
     <div className={'container ' + styles.page + ' ' + styles.menuPage}>
+      <PageMeta title={lang==='ru'?'Меню':'Menu'} description={lang==='ru'?'Концептуальное меню NOIR: эспрессо, авторские напитки, матча, чай, десерты, выпечка и завтраки.':'Explore the NOIR concept menu: espresso, signature drinks, matcha, tea, desserts, pastry and breakfast.'}/>
       <div className={styles.menuHero}>
         <span className="eyebrow">NOIR / MENU</span>
         <div className={styles.menuHeroBottom}><PageTitle eyebrow="" title={t('menu.title')} lead={t('menu.subtitle')}/><p className={styles.menuHeroNote}>{ru?'Кофе, авторские напитки и то, что хочется оставить на десерт.':'Coffee, signature drinks and something to save room for.'}</p></div>
