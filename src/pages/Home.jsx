@@ -14,7 +14,7 @@ const productImages = {
 
 export default function Home() {
   const { t } = useLanguage()
-  const featured = menuItems.slice(0, 4)
+  const featured = menuItems.filter((item) => item.featured)
 
   return (
     <div className={styles.page}>
