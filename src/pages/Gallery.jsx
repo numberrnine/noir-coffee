@@ -1,4 +1,5 @@
 import { useLanguage } from '../features/i18n/index.js'
+import PageMeta from '../components/ui/PageMeta.jsx'
 import PageTitle from '../components/ui/PageTitle.jsx'
 import styles from './pages.module.css'
 const images=[
@@ -12,6 +13,7 @@ const images=[
 export default function Gallery(){
  const {t,lang}=useLanguage(),ru=lang==='ru'
  return <div className={'container '+styles.page+' '+styles.galleryPage}>
+  <PageMeta title={ru?'Галерея':'Gallery'} description={ru?'Визуальные референсы и художественное направление концепции NOIR.':'Visual references and art direction for the NOIR coffee shop concept.'}/>
   <div className={styles.pageMasthead}><span className="eyebrow">NOIR / VISUAL NOTES</span><span className="mono">03 — GALLERY</span></div>
   <PageTitle eyebrow="" title={t('gallery.title')} lead={t('gallery.subtitle')}/>
   <div className={styles.galleryIntro}><p>{ru?'Подборка визуальных референсов для настроения NOIR: свет, фактура, кофе и детали. Это не фотографии реального заведения.':'A collection of visual references for the NOIR mood: light, texture, coffee and details. These are not photographs of a real venue.'}</p><span className="mono">MOODBOARD / UNSPLASH</span></div>
