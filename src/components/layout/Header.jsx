@@ -1,3 +1,4 @@
+import Share from '../ui/Share'
 import { useRef, useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useLanguage } from '../../features/i18n'
@@ -36,7 +37,10 @@ export default function Header() {
         aria-label={t('common.openMenu')}
         aria-haspopup="dialog"
         className="toggle"
-        onClick={() => drawer.current.showModal()}
+        onClick={(e) => {
+          e.currentTarget.focus()
+          drawer.current.showModal()
+        }}
       >
         <i />
       </button>
@@ -57,13 +61,21 @@ export default function Header() {
         </div>
         <nav>
           {navItems.map((i, n) => (
-            <NavLink key={i.key} to={i.to} onClick={close}>
+            <NavLink
+              key={i.key}
+              style={{ '--order': n }}
+              to={i.to}
+              onClick={close}
+            >
               <span>0{n + 1}</span>
               {t('nav.' + i.key)}
             </NavLink>
           ))}
         </nav>
-        <LangSwitcher />
+        <div>
+          <LangSwitcher />
+          <Share />
+        </div>
       </dialog>
     </header>
   )

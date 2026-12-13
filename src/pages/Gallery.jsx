@@ -1,6 +1,8 @@
-import { useRef, useState } from 'react'
+import { lazy, Suspense, useRef, useState } from 'react'
 import PageMeta from '../components/ui/PageMeta'
 import { useLanguage } from '../features/i18n'
+const BlurFade = lazy(() => import('../components/magicui/BlurFade'))
+
 const photos = [
   ['room', 'Зал кофейни', 'Coffee shop interior'],
   ['machine', 'Кофемашина', 'Espresso machine'],
@@ -16,6 +18,15 @@ export default function Gallery() {
   const [index, setIndex] = useState(0)
   const next = (d) => setIndex((i) => (i + d + photos.length) % photos.length)
   const current = photos[index]
+  const image = {
+    src: '/' + current[0] + '.webp',
+    alt: current[ru ? 1 : 2],
+    onTouchStart: (e) => { touch.current = e.touches[0].clientX },
+    onTouchEnd: (e) => {
+      const dx = e.changedTouches[0].clientX - touch.current
+      if (Math.abs(dx) > 55) next(dx < 0 ? 1 : -1)
+    },
+  }
   return (
     <>
       <section className="mosaic">
@@ -62,16 +73,9 @@ export default function Gallery() {
         >
           ×
         </button>
-        <img
-          key={index}
-          src={'/' + current[0] + '.webp'}
-          alt={current[ru ? 1 : 2]}
-          onTouchStart={(e) => (touch.current = e.touches[0].clientX)}
-          onTouchEnd={(e) => {
-            const dx = e.changedTouches[0].clientX - touch.current
-            if (Math.abs(dx) > 55) next(dx < 0 ? 1 : -1)
-          }}
-        />
+        <Suspense fallback={<img {...image} />}>
+          <BlurFade key={index} {...image} />
+        </Suspense>
         <div>
           <button
             aria-label={ru ? 'Назад' : 'Previous'}

@@ -1,3 +1,4 @@
+import Share from '../components/ui/Share'
 import PageMeta from '../components/ui/PageMeta'
 import { useLanguage } from '../features/i18n'
 export default function Contacts() {
@@ -26,13 +27,20 @@ export default function Contacts() {
             </>
           )}
         </h1>
-        <p>{ru ? 'ул. Ленина, 24 · Чебоксары' : '24 Lenin St · Cheboksary'}</p>
-        <p>{ru ? 'Ежедневно с 08:00 до 23:00' : 'Daily from 8 am to 11 pm'}</p>
+        <p>
+          {ru ? 'Чебоксары' : 'Cheboksary'}
+          <br />
+          {t('hours.daily')}
+        </p>
         <p className="note">
           {ru
-            ? 'Вымышленная кофейня. Адрес, схема и часы работы приведены для примера.'
-            : 'Fictional café. Address, map and hours are for illustration only.'}
+            ? 'NOIR — концепт вымышленной кофейни. Схема условная.'
+            : 'NOIR is a fictional café concept. Map for illustration only.'}
         </p>
+        <div className="sharing">
+          {ru ? 'Поделиться' : 'Share'}
+          <Share />
+        </div>
       </div>
       <div className="map" aria-hidden="true">
         <svg viewBox="0 0 32 40">

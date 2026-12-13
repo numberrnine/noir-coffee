@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { useLanguage } from '../features/i18n'
 import PageMeta from '../components/ui/PageMeta'
 import { categories, categoryLabels, menuItems } from '../data/menu'
@@ -6,6 +6,8 @@ import { useLayoutEffect, useRef } from 'react'
 import { ensureGsap } from '../features/animations/gsapSetup'
 import { timing } from '../features/animations/Editorial'
 import styles from './Collection.module.css'
+const ScrollProgress = lazy(() => import('../components/magicui/ScrollProgress'))
+
 export default function Menu() {
   const { lang, t } = useLanguage(),
     ru = lang === 'ru'
@@ -29,11 +31,14 @@ export default function Menu() {
     })
     return () => media.revert()
   }, [active])
-  const items = menuItems.filter(
-    (i) => active === 'all' || i.category === active,
-  )
+  const items = menuItems
+    .filter((i) => active === 'all' || i.category === active)
+    .sort((a, b) => Number(b.featured) - Number(a.featured))
   return (
     <section className="catalog">
+      <Suspense fallback={null}>
+        <ScrollProgress />
+      </Suspense>
       <PageMeta title={t('nav.menu')} description={t('footer.disclaimer')} />
       <div className="banner">
         <div>
@@ -95,8 +100,9 @@ export default function Menu() {
                 alt={i.alt[lang]}
               />
             </div>
-            <small>{categoryLabels[i.category][lang]}</small>
-            <h2>{i.name[lang]}</h2>
+            {i.featured && <small>Signature</small>}
+            <h2>{i.featured ? i.name.en : i.name[lang]}</h2>
+            {i.featured && ru && <span>{i.name.ru.split(' — ')[1]}</span>}
             <p>{i.description[lang]}</p>
             {i.price !== '···' && <span>{i.price}</span>}
           </article>

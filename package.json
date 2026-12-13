@@ -8,18 +8,30 @@
     "unslop": "node tools/unslop/detect.mjs src",
     "dev": "vite --host",
     "build": "vite build",
-    "preview": "vite preview --host"
+    "preview": "vite preview --host",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "node --test tests/openingHours.test.js",
+    "test:e2e": "playwright test",
+    "test:install": "playwright install chromium firefox webkit",
+    "test:report": "playwright show-report",
+    "test:ui": "playwright test --ui"
   },
   "dependencies": {
+    "@fontsource-variable/golos-text": "5.3.1",
     "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource-variable/onest": "5.3.2",
     "@fontsource/cormorant-garamond": "5.3.1",
+    "@fontsource/oranienbaum": "5.3.1",
+    "@fontsource/prata": "5.3.1",
     "gsap": "^3.12.5",
+    "motion": "15.0.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.26.2",
     "split-type": "^0.3.4"
   },
   "devDependencies": {
+    "@playwright/test": "1.66.0",
     "@vitejs/plugin-react": "^4.3.1",
     "vite": "^5.4.8"
   }

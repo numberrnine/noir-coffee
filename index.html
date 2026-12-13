@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#29231e" />
+    <meta name="theme-color" content="#100f0d" />
 
     <title>NOIR — Больше, чем просто кофе.</title>
-    <meta name="description" content="NOIR — концепция современной specialty-кофейни с авторскими напитками, завтраками и десертами." />
+    <meta name="description" content="NOIR — концепция современной specialty-кофейни с авторскими напитками, завтраками и десертами. __HOURS_RU__" />
 
     <meta name="robots" content="index, follow" />
     <meta name="author" content="NOIR Concept" />
@@ -17,12 +17,7 @@
         preload.rel = 'preload'
         preload.as = 'image'
         preload.fetchPriority = 'high'
-        if (matchMedia('(max-aspect-ratio: 4/5)').matches) {
-          preload.imageSrcset = '/images/hero/small.webp 432w, /images/hero/mobile.webp 864w'
-          preload.imageSizes = '100vw'
-        } else {
-          preload.href = '/images/hero/desktop.webp'
-        }
+        preload.href = '/hero.webp'
         document.head.appendChild(preload)
       }
     </script>
@@ -32,7 +27,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="NOIR" />
     <meta property="og:title" content="NOIR — Больше, чем просто кофе." />
-    <meta property="og:description" content="Концепция современной specialty-кофейни: кофе, авторские напитки, завтраки и десерты." />
+    <meta property="og:description" content="Концепция современной specialty-кофейни: кофе, авторские напитки, завтраки и десерты. __HOURS_RU__" />
     <meta property="og:image" content="/og-image.svg" />
     <meta property="og:locale" content="ru_RU" />
     <meta property="og:locale:alternate" content="en_US" />
@@ -40,7 +35,7 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="NOIR — More than just coffee." />
-    <meta name="twitter:description" content="A contemporary specialty coffee shop concept with signature drinks, breakfast and desserts." />
+    <meta name="twitter:description" content="A contemporary specialty coffee shop concept with signature drinks, breakfast and desserts. __HOURS_EN__" />
     <meta name="twitter:image" content="/og-image.svg" />
 
     <!-- Favicon -->

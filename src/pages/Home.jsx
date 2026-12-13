@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom'
 import PageMeta from '../components/ui/PageMeta'
 import { useLanguage } from '../features/i18n'
 export default function Home() {
-  const ru = useLanguage().lang === 'ru'
+  const { lang, t } = useLanguage()
+  const ru = lang === 'ru'
   return (
     <>
       <PageMeta
@@ -16,15 +17,10 @@ export default function Home() {
       />
       <section className="hero">
         <picture>
-          <source
-            media="(max-aspect-ratio: 4/5)"
-            srcSet="/images/hero/mobile.webp 864w, /images/hero/small.webp 432w"
-            sizes="100vw"
-          />
           <img
-            src="/images/hero/desktop.webp"
+            src="/hero.webp"
             width="1536"
-            height="864"
+            height="1024"
             fetchpriority="high"
             alt=""
           />
@@ -35,7 +31,7 @@ export default function Home() {
             ru ? 'Больше, чем просто кофе.' : 'More than just coffee.'
           }
         >
-          <Line>{ru ? 'Больше, чем' : 'More than'}</Line>
+          <Line>{ru ? 'Больше, чем' : 'More than'}</Line>{' '}
           <Line>{ru ? 'просто кофе.' : 'just coffee.'}</Line>
         </h1>
         <p>
@@ -57,6 +53,7 @@ export default function Home() {
         <div>
           <small>NOIR</small>
           <h2>{ru ? 'Кофе и пространство' : 'Coffee and space'}</h2>
+          <p>{t('hours.daily')}</p>
           <Link className="action" to="/about">
             {ru ? 'О нас' : 'About us'}
           </Link>

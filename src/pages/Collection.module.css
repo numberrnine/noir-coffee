@@ -1,37 +1,54 @@
 .grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(30px, 4vw, 80px) 2vw;
-  padding-bottom: 4vh;
+  gap: clamp(32px, 4vw, 76px) 2vw;
+  padding-bottom: 6vh;
+}
+.grid article {
+  position: relative;
 }
 .frame {
   overflow: hidden;
-  background: #382b20;
+  background: var(--surface);
   aspect-ratio: 4/5;
 }
 .frame img {
   width: 100%;
-  transition: transform 0.8s cubic-bezier(0.22, 0.61, 0.36, 1);
+  transition: transform 0.84s var(--curve);
+  filter: saturate(0.62) brightness(0.79);
 }
 .grid small {
-  font-size: clamp(10px, 0.76vw, 13px);
-  margin: 18px 0 9px;
-  color: #d5bb99;
+  position: absolute;
+  top: 14px;
+  left: 12px;
+  color: var(--text);
+  border: 1px solid #e5d9cc55;
+  background: #100f0dcc;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  padding: 3px 8px;
 }
 .grid h2 {
-  font-size: clamp(24px, 2.35vw, 46px);
-  line-height: 1.03;
+  font: 400 clamp(15px, 1.4vw, 24px)/1.24 var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+  margin: 14px 0 6px;
   overflow-wrap: anywhere;
-  letter-spacing: -0.035em;
 }
-.grid article p {
-  margin-top: 10px;
-  font-size: clamp(14px, 1vw, 18px);
-  line-height: 1.55;
+.grid article p,
+.grid article h2 + span {
+  color: var(--secondary);
+  font-size: clamp(14px, 1.04vw, 17px);
+  line-height: 1.45;
+  margin: 5px 0 0;
+}
+.grid article p + span {
+  display: block;
+  margin-top: 12px;
 }
 @media (hover: hover) {
   .grid article:hover img {
-    transform: scale(1.045);
+    transform: scale(1.04);
   }
 }
 @media (max-width: 1000px) {
@@ -45,9 +62,11 @@
     column-gap: 14px;
   }
   .grid small {
-    letter-spacing: 0.06em;
+    font-size: 9px;
+    top: 8px;
+    left: 7px;
   }
   .grid h2 {
-    font-size: clamp(20px, 5.5vw, 30px);
+    font-size: 14px;
   }
 }

@@ -7,3 +7,8 @@ dist-ssr
 !.vscode/extensions.json
 .env
 .env.*
+
+# Playwright
+/playwright-report/
+/test-results/
+/blob-report/

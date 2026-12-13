@@ -34,3 +34,12 @@ Both font families are distributed under SIL OFL 1.1, which permits embedding an
 [Pangram FAQ](https://pangrampangram.com/pages/faq) требует web-покрытия сайтов и поддоменов по просмотрам. Самостоятельное размещение конкретного пакета и Preview проверить в приобретённой EULA. Для Swiss Typefaces отдельные ограничения self-hosting, трафика и доменов в открытой сводке не подтверждены. Для всех платных вариантов отсутствует подтверждение свободного распространения исходных файлов через GitHub. Не включать их в публичный репозиторий. Пробные лицензии не использованы.
 
 Точную коммерческую цену не удалось подтвердить по открытым витринам. Для котировки нужны правообладатель, размер компании, домены включая Preview, месячная аудитория и просмотры, начертания и языки. Никаких покупок. Коммерческие файлы не загружались и их глифы локально не проверялись.
+
+## Reference refinement · актуальные шрифты
+
+В основном интерфейсе работают Prata 400 и Golos Text Variable 400–500. Только в режиме разработки на странице сравнения дополнительно используются Oranienbaum 400, Onest Variable, Cormorant Garamond 400 и Manrope Variable. Прежние лицензии сохранены. Новые лицензии SIL OFL 1.1 и сведения об авторах включены в public/fonts/licenses/OFL-{prata,golos-text,oranienbaum,onest}.txt. Fontsource, локальные WOFF2 с font-display swap. Подробности в NOIR_REFERENCE_REDESIGN_REPORT.md.
+
+## Magic UI and Motion
+
+- [Magic UI](https://github.com/magicuidesign/magicui/tree/56da040f33c58a697d7c39bff9ea1d5eb50646d3/apps/www/registry/magicui) — Scroll Progress and Blur Fade. Adapted for React 18, JSX, CSS Modules, reduced motion, changing menu length and the gallery dialog. MIT, copyright Magic UI. License in public/licenses/Magic-UI.md.
+- [Motion](https://motion.dev/) — runtime for the two lazy components. MIT, license in public/licenses/Motion.md.

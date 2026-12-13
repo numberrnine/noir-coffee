@@ -1,0 +1,57 @@
+.sheet {
+  background: #100f0d;
+  color: #e5d9cc;
+  padding: 4vw;
+  min-height: 100vh;
+  font: 400 15px/1.5 var(--b);
+  font-synthesis: none;
+}
+.sheet header,
+.sheet section {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.sheet header {
+  font: 400 38px var(--d);
+}
+.sheet nav {
+  font: 400 13px var(--b);
+}
+.sheet a {
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid #76695b;
+  padding: 9px;
+  font-size: 13px;
+}
+.sheet a[aria-current] {
+  color: #171410;
+  background: #d9ccbe;
+}
+.sheet p {
+  margin: 24px 0;
+  letter-spacing: 0.06em;
+  font-size: 13px;
+}
+.sheet h1,
+.sheet h2 {
+  font: 400 clamp(43px, 6.4vw, 100px)/1.06 var(--d);
+  letter-spacing: var(--t);
+  margin: 22px 0 6px;
+}
+.sheet h2 {
+  font-size: clamp(26px, 3.1vw, 54px);
+}
+.sheet aside {
+  width: min(100%, 330px);
+}
+.sheet input {
+  width: 100%;
+  display: block;
+  margin: 8px 0 16px;
+  padding: 8px;
+  background: none;
+  border: 1px solid #76695b;
+}
