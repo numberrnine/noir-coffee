@@ -7,7 +7,7 @@ NOIR bundles the following typefaces through Fontsource npm packages. Font files
 - Source: https://github.com/CatharsisFonts/Cormorant
 - Official Google Fonts package directory: https://github.com/google/fonts/tree/main/ofl/cormorantgaramond
 - npm package: @fontsource/cormorant-garamond
-- Used styles: Regular 400, Medium 500, SemiBold 600, Regular Italic 400.
+- Used styles: Regular 400, Medium 500.
 - Font software license: SIL Open Font License 1.1. Full text: `public/fonts/licenses/OFL-Cormorant-Garamond.txt`.
 
 ## Manrope
@@ -19,3 +19,18 @@ NOIR bundles the following typefaces through Fontsource npm packages. Font files
 - Font software license: SIL Open Font License 1.1. Full text: `public/fonts/licenses/OFL-Manrope.txt`.
 
 Both font families are distributed under SIL OFL 1.1, which permits embedding and redistribution with software, subject to the license terms. The typefaces are not sold as standalone files. The license texts below are included with the project.
+
+## Аудит webfont · 13 декабря 2026
+
+**Рекомендация для выпуска** — Cormorant Garamond 400/500 для крупных заголовков и Manrope Variable для интерфейса. Зафиксированы npm-версии 5.3.1 и 5.3.2 соответственно. Набор WOFF2 каждого начертания проверен через fc-query на А–Я, а–я, Ёё, A–Z, a–z. Стили Fontsource используют swap и unicode-range. Цена $0, оба допускают локальную загрузку, нет лимитов доменов и посещаемости. При распространении файлов сохранять copyright и OFL, соблюдать ограничения на переименование модификаций. [OFL](https://openfontlicense.org/how-to-modify-ofl-fonts/).
+
+| Вариант | Проверка языка и стилей | Лицензия и цена |
+|---|---|---|
+| [Canela](https://commercialtype.com/catalog/canela/) | Латиница, Regular и Medium. Russian указан для Canela Text. Для конкретного Display до покупки нужен отдельный образец с ё, й, ₽ и курсивом. | [Web EULA](https://commercialtype.com/licenses) предусматривает собственный сервер, число доменов и суммарные уникальные посещения за месяц. Цена зависит от заказа, итог не подтверждён. |
+| [Editorial New 2.2](https://pangrampangram.com/products/editorial-new) | 16 стилей, Regular 400, WOFF2. Латиница, русского нет в опубликованном списке. Для единой пары не рекомендован. | Web, цена в USD по конфигурации, подтверждённой суммы нет. |
+| [Neue Montreal 3.00](https://pangrampangram.com/products/neue-montreal) | 36 стилей, Regular, Text Regular, Medium, латиница и Russian. Кандидат для платной замены Manrope. | Как у Editorial New, отдельно проверить включение кириллицы в заказ. |
+| [Suisse Int’l](https://www.swisstypefaces.com/fonts/suisse/) | Актуальная версия без номера в каталоге, Regular, Book, Medium и Bold, латиница и кириллица в одном файле. | [Лицензия по компании](https://www.swisstypefaces.com/licensing/) включает Web, разовая. 500 → 50 CHF на странице относится к студенческому предложению Suisse Personal, не к коммерческому заказу NOIR. |
+
+[Pangram FAQ](https://pangrampangram.com/pages/faq) требует web-покрытия сайтов и поддоменов по просмотрам. Самостоятельное размещение конкретного пакета и Preview проверить в приобретённой EULA. Для Swiss Typefaces отдельные ограничения self-hosting, трафика и доменов в открытой сводке не подтверждены. Для всех платных вариантов отсутствует подтверждение свободного распространения исходных файлов через GitHub. Не включать их в публичный репозиторий. Пробные лицензии не использованы.
+
+Точную коммерческую цену не удалось подтвердить по открытым витринам. Для котировки нужны правообладатель, размер компании, домены включая Preview, месячная аудитория и просмотры, начертания и языки. Никаких покупок. Коммерческие файлы не загружались и их глифы локально не проверялись.

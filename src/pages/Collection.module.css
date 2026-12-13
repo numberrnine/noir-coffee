@@ -1,0 +1,53 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(30px, 4vw, 80px) 2vw;
+  padding-bottom: 4vh;
+}
+.frame {
+  overflow: hidden;
+  background: #382b20;
+  aspect-ratio: 4/5;
+}
+.frame img {
+  width: 100%;
+  transition: transform 0.8s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.grid small {
+  font-size: clamp(10px, 0.76vw, 13px);
+  margin: 18px 0 9px;
+  color: #d5bb99;
+}
+.grid h2 {
+  font-size: clamp(24px, 2.35vw, 46px);
+  line-height: 1.03;
+  overflow-wrap: anywhere;
+  letter-spacing: -0.035em;
+}
+.grid article p {
+  margin-top: 10px;
+  font-size: clamp(14px, 1vw, 18px);
+  line-height: 1.55;
+}
+@media (hover: hover) {
+  .grid article:hover img {
+    transform: scale(1.045);
+  }
+}
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 14px;
+  }
+  .grid small {
+    letter-spacing: 0.06em;
+  }
+  .grid h2 {
+    font-size: clamp(20px, 5.5vw, 30px);
+  }
+}

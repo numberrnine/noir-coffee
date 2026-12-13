@@ -1,20 +1,49 @@
-import { useLanguage } from '../features/i18n/index.js'
-import PageMeta from '../components/ui/PageMeta.jsx'
-import PageTitle from '../components/ui/PageTitle.jsx'
-import { contacts } from '../data/contacts.js'
-import styles from './pages.module.css'
-export default function Contacts(){
- const {t,lang}=useLanguage(),ru=lang==='ru'
- const rows=[{label:t('contacts.addressTitle'),value:contacts.address},{label:t('contacts.hoursTitle'),value:contacts.hours},{label:t('contacts.phoneTitle'),value:contacts.phone},{label:t('contacts.emailTitle'),value:contacts.email}]
- return <div className={'container '+styles.page+' '+styles.contactsPage}>
-  <PageMeta title={ru?'Контакты':'Contacts'} description={ru?'Демонстрационные контактные данные концептуальной кофейни NOIR.':'Demonstration contact details for the fictional NOIR coffee shop.'}/>
-  <div className={styles.pageMasthead}><span className="eyebrow">NOIR / FIND US</span><span className="mono">04 — CONTACTS</span></div>
-  <PageTitle eyebrow="" title={t('contacts.title')} lead={t('contacts.subtitle')}/>
-  <div className={styles.contactsLayout}>
-   <div className={styles.contactsIntro}><span className="eyebrow">{ru?'БУДЕМ РАДЫ ВСТРЕЧЕ':'WE WOULD LOVE TO MEET'}</span><h2>{ru?'Ваш следующий кофейный момент начинается здесь.':'Your next coffee moment starts here.'}</h2><p>{ru?'NOIR — вымышленная кофейня. Контактные данные ниже приведены исключительно как демонстрационные примеры.':'NOIR is a fictional coffee shop. The contact details below are demonstration placeholders only.'}</p></div>
-   <div className={styles.contactsDetails}>{rows.map(row=><div key={row.label} className={styles.contactRow}><span className={styles.contactLabel}>{row.label}</span><span className={styles.contactValue}>{row.value}</span></div>)}</div>
-  </div>
-  <div className={styles.mapPanel}><div className={styles.mapPattern}></div><div className={styles.mapLabel}><span className="eyebrow">{ru?'ЛОКАЦИЯ / ДЕМО':'LOCATION / DEMO'}</span><h3>NOIR</h3><p>{ru?'Здесь будет карта после подтверждения реального адреса.':'A map can be added once a real address is confirmed.'}</p></div><span className={styles.mapCoordinates}>NOT A REAL LOCATION / CONCEPT ONLY</span></div>
-  <p className={styles.contactsDisclaimer}>{t('contacts.disclaimer')}</p>
- </div>
+import PageMeta from '../components/ui/PageMeta'
+import { useLanguage } from '../features/i18n'
+export default function Contacts() {
+  const { t, lang } = useLanguage(),
+    ru = lang === 'ru'
+  return (
+    <section className="split contact">
+      <PageMeta
+        title={t('nav.contacts')}
+        description={t('footer.disclaimer')}
+      />
+      <div>
+        <small>{t('nav.contacts')}</small>
+        <h1>
+          {ru ? (
+            <>
+              Будем
+              <br />
+              на связи
+            </>
+          ) : (
+            <>
+              Get in
+              <br />
+              touch
+            </>
+          )}
+        </h1>
+        <p>{ru ? 'ул. Ленина, 24 · Чебоксары' : '24 Lenin St · Cheboksary'}</p>
+        <p>{ru ? 'Ежедневно с 08:00 до 23:00' : 'Daily from 8 am to 11 pm'}</p>
+        <p className="note">
+          {ru
+            ? 'Вымышленная кофейня. Адрес, схема и часы работы приведены для примера.'
+            : 'Fictional café. Address, map and hours are for illustration only.'}
+        </p>
+      </div>
+      <div className="map" aria-hidden="true">
+        <svg viewBox="0 0 32 40">
+          <path
+            d="M16 39Q2 20 2 15a14 14 0 1 1 28 0Q30 20 16 39"
+            fill="currentColor"
+          />
+          <circle cx="16" cy="15" r="6" fill="#181411" />
+        </svg>
+      </div>
+      <img src="/room.webp" alt="" />
+    </section>
+  )
 }
