@@ -29,9 +29,9 @@ export default function Menu() {
     })
     return () => media.revert()
   }, [active])
-  const items = menuItems.filter(
-    (i) => active === 'all' || i.category === active,
-  )
+  const items = menuItems
+    .filter((i) => active === 'all' || i.category === active)
+    .sort((a, b) => Number(b.featured) - Number(a.featured))
   return (
     <section className="catalog">
       <PageMeta title={t('nav.menu')} description={t('footer.disclaimer')} />
@@ -95,8 +95,9 @@ export default function Menu() {
                 alt={i.alt[lang]}
               />
             </div>
-            <small>{categoryLabels[i.category][lang]}</small>
-            <h2>{i.name[lang]}</h2>
+            {i.featured && <small>Signature</small>}
+            <h2>{i.featured ? i.name.en : i.name[lang]}</h2>
+            {i.featured && ru && <span>{i.name.ru.split(' — ')[1]}</span>}
             <p>{i.description[lang]}</p>
             {i.price !== '···' && <span>{i.price}</span>}
           </article>

@@ -72,51 +72,13 @@ export default function Reservations() {
         />
         <small>{t('nav.reservations')}</small>
         <h1>{ru ? 'Забронируйте стол' : 'Reserve a table'}</h1>
+        <p className="intro">
+          {ru
+            ? 'Выберите дату, время и количество гостей.'
+            : 'Choose a date, time and party size.'}
+        </p>
         <div>
           <form onSubmit={onSubmit} noValidate aria-describedby="res-demo-note">
-            <div className="pair">
-              <div className="field">
-                <label htmlFor="res-name">{t('reservations.name')}</label>
-                <input
-                  id="res-name"
-                  name="name"
-                  type="text"
-                  value={values.name}
-                  onChange={onChange}
-                  placeholder={t('reservations.namePlaceholder')}
-                  autoComplete="name"
-                  aria-invalid={Boolean(errors.name)}
-                  aria-describedby={errors.name ? 'res-name-error' : undefined}
-                />
-                {errors.name && (
-                  <span id="res-name-error" className="field-error">
-                    {errors.name}
-                  </span>
-                )}
-              </div>
-              <div className="field">
-                <label htmlFor="res-phone">{t('reservations.phone')}</label>
-                <input
-                  id="res-phone"
-                  name="phone"
-                  type="tel"
-                  value={values.phone}
-                  onChange={onChange}
-                  placeholder={t('reservations.phonePlaceholder')}
-                  autoComplete="tel"
-                  inputMode="tel"
-                  aria-invalid={Boolean(errors.phone)}
-                  aria-describedby={
-                    errors.phone ? 'res-phone-error' : undefined
-                  }
-                />
-                {errors.phone && (
-                  <span id="res-phone-error" className="field-error">
-                    {errors.phone}
-                  </span>
-                )}
-              </div>
-            </div>
             <div className="pair">
               <div className="field">
                 <label htmlFor="res-date">{t('reservations.date')}</label>
@@ -179,19 +141,65 @@ export default function Reservations() {
                 )}
               </div>
             </div>
-            <div>
+            <div className="pair">
               <div className="field">
-                <label htmlFor="res-notes">{t('reservations.notes')}</label>
-                <textarea
-                  id="res-notes"
-                  name="notes"
-                  rows="4"
-                  value={values.notes}
+                <label htmlFor="res-name">{t('reservations.name')}</label>
+                <input
+                  id="res-name"
+                  name="name"
+                  type="text"
+                  value={values.name}
                   onChange={onChange}
-                  placeholder={t('reservations.notesPlaceholder')}
+                  placeholder={t('reservations.namePlaceholder')}
+                  autoComplete="name"
+                  aria-invalid={Boolean(errors.name)}
+                  aria-describedby={errors.name ? 'res-name-error' : undefined}
                 />
+                {errors.name && (
+                  <span id="res-name-error" className="field-error">
+                    {errors.name}
+                  </span>
+                )}
+              </div>
+              <div className="field">
+                <label htmlFor="res-phone">{t('reservations.phone')}</label>
+                <input
+                  id="res-phone"
+                  name="phone"
+                  type="tel"
+                  value={values.phone}
+                  onChange={onChange}
+                  placeholder={t('reservations.phonePlaceholder')}
+                  autoComplete="tel"
+                  inputMode="tel"
+                  aria-invalid={Boolean(errors.phone)}
+                  aria-describedby={
+                    errors.phone ? 'res-phone-error' : undefined
+                  }
+                />
+                {errors.phone && (
+                  <span id="res-phone-error" className="field-error">
+                    {errors.phone}
+                  </span>
+                )}
               </div>
             </div>
+            <details>
+              <summary>{t('reservations.notes')}</summary>{' '}
+              <div>
+                <div className="field">
+                  <label htmlFor="res-notes">{t('reservations.notes')}</label>
+                  <textarea
+                    id="res-notes"
+                    name="notes"
+                    rows="2"
+                    value={values.notes}
+                    onChange={onChange}
+                    placeholder={t('reservations.notesPlaceholder')}
+                  />
+                </div>
+              </div>
+            </details>{' '}
             <p id="res-demo-note" className="note">
               {t('reservations.demoNote')}
             </p>

@@ -30,7 +30,7 @@ export default function Home() {
             ru ? 'Больше, чем просто кофе.' : 'More than just coffee.'
           }
         >
-          <Line>{ru ? 'Больше, чем' : 'More than'}</Line>
+          <Line>{ru ? 'Больше, чем' : 'More than'}</Line>{' '}
           <Line>{ru ? 'просто кофе.' : 'just coffee.'}</Line>
         </h1>
         <p>
