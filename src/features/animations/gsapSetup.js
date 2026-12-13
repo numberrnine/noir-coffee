@@ -6,6 +6,8 @@ let registered = false
 export function ensureGsap() {
   if (!registered) {
     gsap.registerPlugin(ScrollTrigger)
+    // Keep short reveals on wall time even when WebKit drops frames.
+    gsap.ticker.lagSmoothing(0)
     registered = true
   }
   return { gsap, ScrollTrigger }

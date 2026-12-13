@@ -5,6 +5,7 @@ import {
   todayISO,
   isOpenAt,
 } from '../data/openingHours.js'
+import { ShimmerButton } from '../components/magicui/Accents'
 import { useState } from 'react'
 import { useLanguage } from '../features/i18n/index.js'
 import PageMeta from '../components/ui/PageMeta.jsx'
@@ -216,9 +217,9 @@ export default function Reservations() {
               {t('reservations.demoNote')}
             </p>
             <div>
-              <button type="submit" className="action fill">
+              <ShimmerButton type="submit" className="action fill">
                 {t('reservations.submit')}
-              </button>
+              </ShimmerButton>
             </div>
             {success && (
               <p role="status" aria-live="polite">

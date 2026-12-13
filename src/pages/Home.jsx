@@ -1,4 +1,6 @@
-import { Line } from '../features/animations/Editorial'
+import { TextAnimate } from '../components/magicui/TextAnimate'
+import { ShimmerButton, AnimatedShinyText } from '../components/magicui/Accents'
+import { timing } from '../features/animations/timing'
 import { Link } from 'react-router-dom'
 import PageMeta from '../components/ui/PageMeta'
 import { useLanguage } from '../features/i18n'
@@ -25,14 +27,18 @@ export default function Home() {
             alt=""
           />
         </picture>
-        <small>Specialty coffee shop</small>
+        <small>
+          <AnimatedShinyText>Specialty coffee shop</AnimatedShinyText>
+        </small>
         <h1
           aria-label={
             ru ? 'Больше, чем просто кофе.' : 'More than just coffee.'
           }
         >
-          <Line>{ru ? 'Больше, чем' : 'More than'}</Line>{' '}
-          <Line>{ru ? 'просто кофе.' : 'just coffee.'}</Line>
+          <TextAnimate>{ru ? 'Больше, чем' : 'More than'}</TextAnimate>{' '}
+          <TextAnimate delay={timing.stagger * 2}>
+            {ru ? 'просто кофе.' : 'just coffee.'}
+          </TextAnimate>
         </h1>
         <p>
           {ru ? 'Атмосфера. Вкус. Культура.' : 'Atmosphere. Taste. Culture.'}
@@ -41,9 +47,9 @@ export default function Home() {
           <Link className="action fill" to="/menu">
             {ru ? 'Открыть меню' : 'View menu'}
           </Link>
-          <Link className="action" to="/reservations">
+          <ShimmerButton as={Link} className="action" to="/reservations">
             {ru ? 'Забронировать стол' : 'Reserve a table'}
-          </Link>
+          </ShimmerButton>
         </div>
         <a href="#story" className="scroll">
           Scroll
