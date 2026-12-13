@@ -30,9 +30,7 @@ export default function Contacts() {
         <p>
           {ru ? 'Чебоксары' : 'Cheboksary'}
           <br />
-          {ru
-            ? 'Адрес и часы работы не указаны.'
-            : 'Address and hours are not listed.'}
+          {t('hours.daily')}
         </p>
         <p className="note">
           {ru

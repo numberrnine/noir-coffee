@@ -1,4 +1,13 @@
+import { hours } from '../../../data/openingHours.js'
+
+const { open, close } = hours
 const ru = {
+  hours: {
+    daily: `Ежедневно с ${open} до ${close}`,
+    hint: `Часы работы: ежедневно ${open}–${close}`,
+    invalid: `Указано недопустимое время бронирования.\nNOIR работает ежедневно с ${open} до ${close}. Пожалуйста, выберите время в пределах рабочих часов.`,
+    local: 'По времени Чебоксар',
+  },
   meta: {
     title: 'NOIR — Specialty Coffee (Concept)',
     description: 'Концептуальный сайт авторской specialty-кофейни. Демонстрационный проект.',

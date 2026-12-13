@@ -937,3 +937,32 @@ small {
 .mast dialog nav a:not(.active){color:var(--secondary)}
 .mast dialog nav a:hover,.mast dialog nav a:focus-visible{color:var(--text)}
 @media(max-width:700px){.mast dialog{padding-top:max(26px,env(safe-area-inset-top))}}
+
+.reserve #res-time {
+  transition: border-color 240ms ease;
+}
+.reserve #res-time[aria-invalid='true'] {
+  border-color: #b27d75;
+}
+#res-time-hint, #res-time-error {
+  font-size: 13px;
+  line-height: 1.45;
+}
+#res-time-hint {
+  color: var(--secondary);
+}
+#res-time-error {
+  display: grid;
+  grid-template-rows: 0fr;
+  color: #e6afa5;
+  white-space: pre-line;
+  opacity: 0;
+  transition: grid-template-rows 240ms ease, opacity 240ms ease;
+}
+#res-time-error:not(:empty) {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+#res-time-error > span {
+  overflow: hidden;
+}

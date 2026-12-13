@@ -1,3 +1,10 @@
+import {
+  hours,
+  suggestions,
+  lastMinute,
+  todayISO,
+  isOpenAt,
+} from '../data/openingHours.js'
 import { useState } from 'react'
 import { useLanguage } from '../features/i18n/index.js'
 import PageMeta from '../components/ui/PageMeta.jsx'
@@ -8,16 +15,6 @@ const initial = {
   time: '',
   guests: '2',
   notes: '',
-}
-function todayISO() {
-  const d = new Date()
-  return (
-    d.getFullYear() +
-    '-' +
-    String(d.getMonth() + 1).padStart(2, '0') +
-    '-' +
-    String(d.getDate()).padStart(2, '0')
-  )
 }
 function validate(v, t) {
   const errors = {}
@@ -34,7 +31,7 @@ function validate(v, t) {
     Number.isNaN(Date.parse(v.date))
   )
     errors.date = t('reservations.errors.datePast')
-  if (!v.time) errors.time = t('reservations.errors.timeRequired')
+  if (!isOpenAt(v.time)) errors.time = true
   const guests = Number(v.guests)
   if (!v.guests) errors.guests = t('reservations.errors.guestsRequired')
   else if (!Number.isInteger(guests) || guests < 1 || guests > 12)
@@ -50,12 +47,15 @@ export default function Reservations() {
   const onChange = (e) => {
     const { name, value } = e.target
     setValues((v) => ({ ...v, [name]: value }))
-    setErrors((v) => ({ ...v, [name]: '' }))
+    setErrors((v) => ({ ...v, [name]: name === 'time' && !isOpenAt(value) }))
     setSuccess(false)
   }
   const onSubmit = (e) => {
     e.preventDefault()
-    const next = validate(values, t)
+    const time = e.currentTarget.elements.namedItem('time').value
+    if (time !== values.time) setValues({ ...values, time })
+    const next = validate({ ...values, time }, t)
+    if (next.time) e.currentTarget.elements.namedItem('time').focus()
     setErrors(next)
     setSuccess(Object.keys(next).length === 0)
   }
@@ -73,9 +73,7 @@ export default function Reservations() {
         <small>{t('nav.reservations')}</small>
         <h1>{ru ? 'Забронируйте стол' : 'Reserve a table'}</h1>
         <p className="intro">
-          {ru
-            ? 'Выберите дату, время и количество гостей.'
-            : 'Choose a date, time and party size.'}
+          {t('hours.daily')} <br /> {t('hours.local')}
         </p>
         <div>
           <form onSubmit={onSubmit} noValidate aria-describedby="res-demo-note">
@@ -104,16 +102,30 @@ export default function Reservations() {
                   id="res-time"
                   name="time"
                   type="time"
+                  min={hours.open}
+                  max={lastMinute}
+                  step={60}
+                  required
+                  list="res-times"
+                  onBlur={(e) => {
+                    const invalid = !isOpenAt(e.currentTarget.value)
+                    setErrors((prev) => ({ ...prev, time: invalid }))
+                    if (invalid) setSuccess(false)
+                  }}
                   value={values.time}
                   onChange={onChange}
                   aria-invalid={Boolean(errors.time)}
-                  aria-describedby={errors.time ? 'res-time-error' : undefined}
+                  aria-describedby="res-time-hint res-time-error"
                 />
-                {errors.time && (
-                  <span id="res-time-error" className="field-error">
-                    {errors.time}
-                  </span>
-                )}
+                <datalist id="res-times">
+                  {suggestions.map((time) => (
+                    <option key={time} value={time} />
+                  ))}
+                </datalist>
+                <span id="res-time-hint">{t('hours.hint')}</span>
+                <span id="res-time-error" aria-live="polite" aria-atomic="true">
+                  {errors.time && <span>{t('hours.invalid')}</span>}
+                </span>
               </div>
             </div>
             <div>

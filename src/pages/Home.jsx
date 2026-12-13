@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom'
 import PageMeta from '../components/ui/PageMeta'
 import { useLanguage } from '../features/i18n'
 export default function Home() {
-  const ru = useLanguage().lang === 'ru'
+  const { lang, t } = useLanguage()
+  const ru = lang === 'ru'
   return (
     <>
       <PageMeta
@@ -52,6 +53,7 @@ export default function Home() {
         <div>
           <small>NOIR</small>
           <h2>{ru ? 'Кофе и пространство' : 'Coffee and space'}</h2>
+          <p>{t('hours.daily')}</p>
           <Link className="action" to="/about">
             {ru ? 'О нас' : 'About us'}
           </Link>
