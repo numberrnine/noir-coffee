@@ -5,6 +5,7 @@
   "type": "module",
   "description": "NOIR — concept site for a fictional specialty coffee shop",
   "scripts": {
+    "unslop": "node tools/unslop/detect.mjs src",
     "dev": "vite --host",
     "build": "vite build",
     "preview": "vite preview --host"

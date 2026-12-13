@@ -1,0 +1,30 @@
+name: Unslop
+on:
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'tools/unslop/**'
+      - '.github/workflows/unslop.yml'
+  push:
+    branches: ['noir-unslop', 'noir-visual-production', 'noir-premium-redesign']
+    paths:
+      - 'src/**'
+      - 'tools/unslop/**'
+      - '.github/workflows/unslop.yml'
+permissions:
+  contents: read
+jobs:
+  design:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Unslop design signals
+        shell: bash
+        run: |
+          result=0
+          node tools/unslop/detect.mjs src --json > "$RUNNER_TEMP/unslop.json" || result=$?
+          if (( result > 1 )); then exit "$result"; fi
+          node tools/unslop/summary.mjs "$RUNNER_TEMP/unslop.json" >> "$GITHUB_STEP_SUMMARY"
