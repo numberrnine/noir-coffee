@@ -8,6 +8,9 @@ import '@fontsource-variable/golos-text'
 import '../assets/styles/variables.css'
 import '../assets/styles/global.css'
 
+import { installMotionTokens } from '../features/animations/timing'
+
+installMotionTokens()
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <BrowserRouter>

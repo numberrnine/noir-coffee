@@ -1,10 +1,8 @@
-import { lazy, Suspense, useState } from 'react'
+import { lazy, Suspense, useRef, useState } from 'react'
 import { useLanguage } from '../features/i18n'
 import PageMeta from '../components/ui/PageMeta'
 import { categories, categoryLabels, menuItems } from '../data/menu'
-import { useLayoutEffect, useRef } from 'react'
-import { ensureGsap } from '../features/animations/gsapSetup'
-import { timing } from '../features/animations/Editorial'
+import { useBlurFadeGrid } from '../components/magicui/useBlurFadeGrid'
 import styles from './Collection.module.css'
 const ScrollProgress = lazy(() => import('../components/magicui/ScrollProgress'))
 
@@ -13,24 +11,7 @@ export default function Menu() {
     ru = lang === 'ru'
   const [active, setActive] = useState('all')
   const grid = useRef(null)
-  useLayoutEffect(() => {
-    const { gsap } = ensureGsap()
-    const media = gsap.matchMedia()
-    media.add('(prefers-reduced-motion: no-preference)', () => {
-      const rows = [...grid.current.children]
-      rows.forEach((card, i) => {
-        gsap.from(card, {
-          y: 16,
-          opacity: 0.82,
-          duration: timing.reveal,
-          delay: (i % 4) * 0.055,
-          ease: 'power3.out',
-          scrollTrigger: { trigger: card, start: 'top 99%', once: true },
-        })
-      })
-    })
-    return () => media.revert()
-  }, [active])
+  useBlurFadeGrid(grid, active)
   const items = menuItems
     .filter((i) => active === 'all' || i.category === active)
     .sort((a, b) => Number(b.featured) - Number(a.featured))

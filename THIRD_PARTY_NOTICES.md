@@ -41,5 +41,5 @@ Both font families are distributed under SIL OFL 1.1, which permits embedding an
 
 ## Magic UI and Motion
 
-- [Magic UI](https://github.com/magicuidesign/magicui/tree/56da040f33c58a697d7c39bff9ea1d5eb50646d3/apps/www/registry/magicui) — Scroll Progress and Blur Fade. Adapted for React 18, JSX, CSS Modules, reduced motion, changing menu length and the gallery dialog. MIT, copyright Magic UI. License in public/licenses/Magic-UI.md.
+- [Magic UI](https://github.com/magicuidesign/magicui/tree/56da040f33c58a697d7c39bff9ea1d5eb50646d3/apps/www/registry/magicui) — Scroll Progress, Blur Fade, Text Animate, Shimmer Button and Animated Shiny Text. Local variants use GSAP, SplitType, CSS and Web Animations for the hero and menu. Adapted for React 18, JSX, CSS Modules, reduced motion, changing menu length and the gallery dialog. MIT, copyright Magic UI. License in public/licenses/Magic-UI.md.
 - [Motion](https://motion.dev/) — runtime for the two lazy components. MIT, license in public/licenses/Motion.md.

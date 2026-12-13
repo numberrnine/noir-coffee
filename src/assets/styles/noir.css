@@ -393,10 +393,6 @@ p.note,
   --beige: #a78661;
   --cocoa: #665044;
   --paper: #f5f0e8;
-  --micro: 0.2s;
-  --standard: 0.38s;
-  --reveal: 0.74s;
-  --curve: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 body {
   font-kerning: normal;
@@ -475,7 +471,7 @@ button:active {
   cursor: zoom-in;
 }
 .mosaic button img {
-  transition: transform var(--reveal) var(--curve);
+  transition: transform var(--standard) var(--curve);
 }
 .viewer {
   background: #19130f;
@@ -523,17 +519,40 @@ button:active {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .mast dialog[open] {
-    animation: slide var(--standard) var(--curve);
+  .mast dialog {
+    transform: translateX(100%);
+    transition: transform var(--standard) var(--curve), display var(--standard) allow-discrete, overlay var(--standard) allow-discrete;
   }
-  dialog[open]::backdrop,
+  .mast dialog[open] { transform: translateX(0); }
+  .mast dialog:not([open]) { pointer-events: none; }
+  @starting-style {
+    .mast dialog[open] { transform: translateX(100%); }
+  }
+  .mast dialog::backdrop {
+    opacity: 0;
+    transition: opacity var(--standard), display var(--standard) allow-discrete, overlay var(--standard) allow-discrete;
+  }
+  .mast dialog[open]::backdrop { opacity: 1; }
+  @starting-style { .mast dialog[open]::backdrop { opacity: 0; } }
+  .mast > .word, .mast > nav, .mast > .lang-switcher, .mast > .toggle {
+    animation: mast-in var(--reveal) var(--curve) backwards;
+  }
+  .mast > nav, .mast > .lang-switcher, .mast > .toggle { animation-delay: var(--stagger); }
+  .reserve .field-error, .reserve [role="status"] {
+    animation: itemIn var(--micro) var(--curve);
+  }
+  .reserve .field input, .reserve .field textarea {
+    transition: border-color var(--micro), background-color var(--micro);
+  }
+  .reserve .field :is(input,textarea):focus {background-color:var(--surface)}
+  .reserve .field:focus-within label {color:var(--text)}
+  .reserve .field label,.lang-switcher button {transition:color var(--micro)}
+  @keyframes mast-in {
+    from { opacity: 0.35; translate: 0 -5px; }
+  }
+  .viewer[open]::backdrop,
   .viewer[open] {
     animation: fade var(--standard) var(--curve);
-  }
-  @keyframes slide {
-    from {
-      transform: translateX(100%);
-    }
   }
   @keyframes fade {
     from {
@@ -777,8 +796,8 @@ small {
   color: var(--secondary);
 }
 .mast dialog[open] nav a {
-  animation: itemIn 0.46s var(--curve) both;
-  animation-delay: calc(0.08s + var(--order) * 0.045s);
+  animation: itemIn var(--standard) var(--curve) both;
+  animation-delay: calc(var(--stagger) * var(--order));
 }
 @keyframes itemIn {
   from {

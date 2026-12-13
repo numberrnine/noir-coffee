@@ -17,3 +17,41 @@
     opacity: 1 !important;
   }
 }
+
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.spark {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  transform: translateX(-110%);
+  background: linear-gradient(108deg, transparent 30%, rgb(229 217 204 / 17%), transparent 70%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  a.shimmer .spark {
+    animation: sweep var(--hero) var(--hero) var(--curve) both;
+  }
+  .shimmer:focus-visible .spark,
+  button.shimmer:hover .spark {
+    animation: sweep var(--reveal) var(--curve) both;
+  }
+  @supports (background-clip: text) {
+    .shiny {
+      --shiny-width: 5em;
+      background: linear-gradient(100deg, transparent, var(--text), transparent)
+        no-repeat calc(-1 * var(--shiny-width)) 0 / var(--shiny-width) 100%;
+      background-clip: text;
+      color: color-mix(in srgb, var(--secondary) 82%, transparent);
+      animation: shine var(--hero) var(--micro) var(--curve) both;
+    }
+  }
+}
+@keyframes sweep {
+  from { transform: translateX(-110%); }
+  to { transform: translateX(110%); }
+}
+@keyframes shine {
+  to { background-position: calc(100% + var(--shiny-width)) 0; }
+}
