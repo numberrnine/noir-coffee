@@ -17,14 +17,14 @@ export default function Editorial() {
       if (hero) {
         const image = hero.querySelector('picture')
         const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
-        tl.from(image, { scale: 1.075, opacity: 0.55, duration: timing.hero })
+        tl.from(image, { scale: 1.045, opacity: 0.55, duration: timing.hero })
           .from(
             hero.querySelector('small'),
             { autoAlpha: 0.28, y: 10, duration: timing.standard },
             0.05,
           )
           .from(
-            hero.querySelectorAll('p,.choices'),
+            hero.querySelectorAll('p,.choices a'),
             { opacity: 0.24, y: 15, stagger: 0.09, duration: timing.reveal },
             0.46,
           )
@@ -81,7 +81,7 @@ export function Line({ children }) {
       const split = new SplitType(ref.current, { types: 'words' })
       const tween = ensureGsap().gsap.from(split.words, {
         opacity: 0.24,
-        yPercent: 50,
+        yPercent: 112,
         delay:
           ref.current.previousElementSibling?.nodeName === 'SPAN' ? 0.22 : 0.1,
         duration: timing.reveal,

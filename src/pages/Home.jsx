@@ -16,15 +16,10 @@ export default function Home() {
       />
       <section className="hero">
         <picture>
-          <source
-            media="(max-aspect-ratio: 4/5)"
-            srcSet="/images/hero/mobile.webp 864w, /images/hero/small.webp 432w"
-            sizes="100vw"
-          />
           <img
-            src="/images/hero/desktop.webp"
+            src="/hero.webp"
             width="1536"
-            height="864"
+            height="1024"
             fetchpriority="high"
             alt=""
           />
