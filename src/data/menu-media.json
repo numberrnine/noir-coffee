@@ -1,0 +1,306 @@
+{
+  "espresso": {
+    "image": "/images/menu/espresso-bar/espresso.webp",
+    "thumb": "/images/menu/espresso-bar/espresso-288.webp",
+    "alt": {
+      "ru": "Эспрессо · эспрессо-бар",
+      "en": "Espresso · NOIR"
+    }
+  },
+  "double-espresso": {
+    "image": "/images/menu/espresso-bar/double-espresso.webp",
+    "thumb": "/images/menu/espresso-bar/double-espresso-288.webp",
+    "alt": {
+      "ru": "Двойной эспрессо · эспрессо-бар",
+      "en": "Double espresso · NOIR"
+    }
+  },
+  "americano": {
+    "image": "/images/menu/espresso-bar/americano.webp",
+    "thumb": "/images/menu/espresso-bar/americano-288.webp",
+    "alt": {
+      "ru": "Американо · эспрессо-бар",
+      "en": "Americano · NOIR"
+    }
+  },
+  "cappuccino": {
+    "image": "/images/menu/espresso-bar/cappuccino.webp",
+    "thumb": "/images/menu/espresso-bar/cappuccino-288.webp",
+    "alt": {
+      "ru": "Капучино · эспрессо-бар",
+      "en": "Cappuccino · NOIR"
+    }
+  },
+  "flat-white": {
+    "image": "/images/menu/espresso-bar/flat-white.webp",
+    "thumb": "/images/menu/espresso-bar/flat-white-288.webp",
+    "alt": {
+      "ru": "Флэт уайт · эспрессо-бар",
+      "en": "Flat white · NOIR"
+    }
+  },
+  "latte": {
+    "image": "/images/menu/espresso-bar/latte.webp",
+    "thumb": "/images/menu/espresso-bar/latte-288.webp",
+    "alt": {
+      "ru": "Латте · эспрессо-бар",
+      "en": "Latte · NOIR"
+    }
+  },
+  "raf": {
+    "image": "/images/menu/espresso-bar/raf.webp",
+    "thumb": "/images/menu/espresso-bar/raf-288.webp",
+    "alt": {
+      "ru": "Раф-кофе · эспрессо-бар",
+      "en": "Raf coffee · NOIR"
+    }
+  },
+  "black-velvet": {
+    "image": "/images/menu/signature/black-velvet.webp",
+    "thumb": "/images/menu/signature/black-velvet-288.webp",
+    "alt": {
+      "ru": "BLACK VELVET — Чёрный бархат · авторский напиток",
+      "en": "BLACK VELVET · NOIR"
+    }
+  },
+  "pistachio-cloud": {
+    "image": "/images/menu/signature/pistachio-cloud.webp",
+    "thumb": "/images/menu/signature/pistachio-cloud-288.webp",
+    "alt": {
+      "ru": "PISTACHIO CLOUD — Фисташковое облако · авторский напиток",
+      "en": "PISTACHIO CLOUD · NOIR"
+    }
+  },
+  "noir-tonic": {
+    "image": "/images/menu/signature/noir-tonic.webp",
+    "thumb": "/images/menu/signature/noir-tonic-288.webp",
+    "alt": {
+      "ru": "NOIR TONIC — Нуар тоник · авторский напиток",
+      "en": "NOIR TONIC · NOIR"
+    }
+  },
+  "midnight": {
+    "image": "/images/menu/signature/midnight.webp",
+    "thumb": "/images/menu/signature/midnight-288.webp",
+    "alt": {
+      "ru": "MIDNIGHT — Полночь · авторский напиток",
+      "en": "MIDNIGHT · NOIR"
+    }
+  },
+  "cold-brew": {
+    "image": "/images/menu/cold-brew/cold-brew.webp",
+    "thumb": "/images/menu/cold-brew/cold-brew-288.webp",
+    "alt": {
+      "ru": "Колд брю · холодный кофе",
+      "en": "Cold brew · NOIR"
+    }
+  },
+  "iced-americano": {
+    "image": "/images/menu/cold-brew/iced-americano.webp",
+    "thumb": "/images/menu/cold-brew/iced-americano-288.webp",
+    "alt": {
+      "ru": "Айс американо · холодный кофе",
+      "en": "Iced americano · NOIR"
+    }
+  },
+  "iced-latte": {
+    "image": "/images/menu/cold-brew/iced-latte.webp",
+    "thumb": "/images/menu/cold-brew/iced-latte-288.webp",
+    "alt": {
+      "ru": "Айс латте · холодный кофе",
+      "en": "Iced latte · NOIR"
+    }
+  },
+  "iced-vanilla-latte": {
+    "image": "/images/menu/cold-brew/iced-vanilla-latte.webp",
+    "thumb": "/images/menu/cold-brew/iced-vanilla-latte-288.webp",
+    "alt": {
+      "ru": "Айс ванильный латте · холодный кофе",
+      "en": "Iced vanilla latte · NOIR"
+    }
+  },
+  "iced-pistachio": {
+    "image": "/images/menu/cold-brew/iced-pistachio.webp",
+    "thumb": "/images/menu/cold-brew/iced-pistachio-288.webp",
+    "alt": {
+      "ru": "Айс фисташка · холодный кофе",
+      "en": "Iced pistachio · NOIR"
+    }
+  },
+  "matcha": {
+    "image": "/images/menu/matcha-tea/matcha.webp",
+    "thumb": "/images/menu/matcha-tea/matcha-288.webp",
+    "alt": {
+      "ru": "Матча · матча и чай",
+      "en": "Matcha · NOIR"
+    }
+  },
+  "matcha-latte": {
+    "image": "/images/menu/matcha-tea/matcha-latte.webp",
+    "thumb": "/images/menu/matcha-tea/matcha-latte-288.webp",
+    "alt": {
+      "ru": "Матча латте · матча и чай",
+      "en": "Matcha latte · NOIR"
+    }
+  },
+  "iced-matcha": {
+    "image": "/images/menu/matcha-tea/iced-matcha.webp",
+    "thumb": "/images/menu/matcha-tea/iced-matcha-288.webp",
+    "alt": {
+      "ru": "Айс матча · матча и чай",
+      "en": "Iced matcha · NOIR"
+    }
+  },
+  "iced-matcha-latte": {
+    "image": "/images/menu/matcha-tea/iced-matcha-latte.webp",
+    "thumb": "/images/menu/matcha-tea/iced-matcha-latte-288.webp",
+    "alt": {
+      "ru": "Айс матча латте · матча и чай",
+      "en": "Iced matcha latte · NOIR"
+    }
+  },
+  "sencha": {
+    "image": "/images/menu/matcha-tea/sencha.webp",
+    "thumb": "/images/menu/matcha-tea/sencha-288.webp",
+    "alt": {
+      "ru": "Сенча · матча и чай",
+      "en": "Sencha · NOIR"
+    }
+  },
+  "jasmine-tea": {
+    "image": "/images/menu/matcha-tea/jasmine-tea.webp",
+    "thumb": "/images/menu/matcha-tea/jasmine-tea-288.webp",
+    "alt": {
+      "ru": "Жасминовый чай · матча и чай",
+      "en": "Jasmine tea · NOIR"
+    }
+  },
+  "black-tea": {
+    "image": "/images/menu/matcha-tea/black-tea.webp",
+    "thumb": "/images/menu/matcha-tea/black-tea-288.webp",
+    "alt": {
+      "ru": "Чёрный чай · матча и чай",
+      "en": "Black tea · NOIR"
+    }
+  },
+  "berry-tea": {
+    "image": "/images/menu/matcha-tea/berry-tea.webp",
+    "thumb": "/images/menu/matcha-tea/berry-tea-288.webp",
+    "alt": {
+      "ru": "Ягодный чай · матча и чай",
+      "en": "Berry tea · NOIR"
+    }
+  },
+  "basque-cheesecake": {
+    "image": "/images/menu/desserts/basque-cheesecake.webp",
+    "thumb": "/images/menu/desserts/basque-cheesecake-288.webp",
+    "alt": {
+      "ru": "Баскский чизкейк · десерт",
+      "en": "Basque cheesecake · NOIR"
+    }
+  },
+  "chocolate-tart": {
+    "image": "/images/menu/desserts/chocolate-tart.webp",
+    "thumb": "/images/menu/desserts/chocolate-tart-288.webp",
+    "alt": {
+      "ru": "Тарт с тёмным шоколадом · десерт",
+      "en": "Dark chocolate tart · NOIR"
+    }
+  },
+  "pistachio-tiramisu": {
+    "image": "/images/menu/desserts/pistachio-tiramisu.webp",
+    "thumb": "/images/menu/desserts/pistachio-tiramisu-288.webp",
+    "alt": {
+      "ru": "Фисташковый тирамису · десерт",
+      "en": "Pistachio tiramisu · NOIR"
+    }
+  },
+  "brownie": {
+    "image": "/images/menu/desserts/brownie.webp",
+    "thumb": "/images/menu/desserts/brownie-288.webp",
+    "alt": {
+      "ru": "Брауни · десерт",
+      "en": "Brownie · NOIR"
+    }
+  },
+  "croissant": {
+    "image": "/images/menu/bakery/croissant.webp",
+    "thumb": "/images/menu/bakery/croissant-288.webp",
+    "alt": {
+      "ru": "Классический круассан · выпечка",
+      "en": "Classic croissant · NOIR"
+    }
+  },
+  "almond-croissant": {
+    "image": "/images/menu/bakery/almond-croissant.webp",
+    "thumb": "/images/menu/bakery/almond-croissant-288.webp",
+    "alt": {
+      "ru": "Миндальный круассан · выпечка",
+      "en": "Almond croissant · NOIR"
+    }
+  },
+  "pistachio-croissant": {
+    "image": "/images/menu/bakery/pistachio-croissant.webp",
+    "thumb": "/images/menu/bakery/pistachio-croissant-288.webp",
+    "alt": {
+      "ru": "Фисташковый круассан · выпечка",
+      "en": "Pistachio croissant · NOIR"
+    }
+  },
+  "cinnamon-roll": {
+    "image": "/images/menu/bakery/cinnamon-roll.webp",
+    "thumb": "/images/menu/bakery/cinnamon-roll-288.webp",
+    "alt": {
+      "ru": "Синнабон · выпечка",
+      "en": "Cinnamon roll · NOIR"
+    }
+  },
+  "avocado-toast": {
+    "image": "/images/menu/breakfast/avocado-toast.webp",
+    "thumb": "/images/menu/breakfast/avocado-toast-288.webp",
+    "alt": {
+      "ru": "Тост с авокадо · завтрак",
+      "en": "Avocado toast · NOIR"
+    }
+  },
+  "noir-croissant": {
+    "image": "/images/menu/breakfast/noir-croissant.webp",
+    "thumb": "/images/menu/breakfast/noir-croissant-288.webp",
+    "alt": {
+      "ru": "Круассан NOIR · завтрак",
+      "en": "NOIR croissant · NOIR"
+    }
+  },
+  "french-toast": {
+    "image": "/images/menu/breakfast/french-toast.webp",
+    "thumb": "/images/menu/breakfast/french-toast-288.webp",
+    "alt": {
+      "ru": "Френч-тост · завтрак",
+      "en": "French toast · NOIR"
+    }
+  },
+  "granola": {
+    "image": "/images/menu/breakfast/granola.webp",
+    "thumb": "/images/menu/breakfast/granola-288.webp",
+    "alt": {
+      "ru": "Гранола-боул · завтрак",
+      "en": "Granola bowl · NOIR"
+    }
+  },
+  "oatmeal": {
+    "image": "/images/menu/breakfast/oatmeal.webp",
+    "thumb": "/images/menu/breakfast/oatmeal-288.webp",
+    "alt": {
+      "ru": "Сливочная овсянка · завтрак",
+      "en": "Creamy oatmeal · NOIR"
+    }
+  },
+  "syrniki": {
+    "image": "/images/menu/breakfast/syrniki.webp",
+    "thumb": "/images/menu/breakfast/syrniki-288.webp",
+    "alt": {
+      "ru": "Сырники · завтрак",
+      "en": "Syrniki · NOIR"
+    }
+  }
+}

@@ -1,3 +1,4 @@
+import Editorial from "../../features/animations/Editorial"
 import { Outlet } from 'react-router-dom'
 import Header from './Header.jsx'
 import Footer from './Footer.jsx'
@@ -9,6 +10,7 @@ export default function Layout() {
       <Header />
       <main className={styles.main}>
         <Outlet />
+        <Editorial />
       </main>
       <Footer />
     </div>

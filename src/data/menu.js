@@ -1,3 +1,4 @@
+import media from './menu-media.json'
 export const categories = ['all', 'espressoBar', 'signature', 'coldBrew', 'matchaTea', 'desserts', 'bakery', 'breakfast']
 
 export const categoryLabels = {
@@ -54,6 +55,7 @@ const products = [
 
 export const menuItems = products.map((product, index) => ({
   ...product,
+  ...media[product.id],
   index: String(index + 1).padStart(2, '0'),
   price: '···',
   featured: product.category === 'signature',

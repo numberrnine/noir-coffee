@@ -1,0 +1,50 @@
+[
+  {
+    "version": "13.8.0",
+    "time": "2026-12-13T17:33:44.567Z",
+    "formFactor": "mobile",
+    "throttling": "simulate",
+    "performance": 0.86,
+    "accessibility": 0.95,
+    "metrics": {
+      "first-contentful-paint": 1052.178,
+      "largest-contentful-paint": 4128.267,
+      "cumulative-layout-shift": 0.0001571600051470018,
+      "total-blocking-time": 90,
+      "speed-index": 1954.9415820003208
+    },
+    "warnings": []
+  },
+  {
+    "version": "13.8.0",
+    "time": "2026-12-13T17:34:27.800Z",
+    "formFactor": "mobile",
+    "throttling": "simulate",
+    "performance": 1,
+    "accessibility": 0.95,
+    "metrics": {
+      "first-contentful-paint": 1053.381,
+      "largest-contentful-paint": 1053.381,
+      "cumulative-layout-shift": 0.0001620712553078456,
+      "total-blocking-time": 59.5,
+      "speed-index": 2286.6493780002365
+    },
+    "warnings": []
+  },
+  {
+    "version": "13.8.0",
+    "time": "2026-12-13T17:34:50.600Z",
+    "formFactor": "mobile",
+    "throttling": "simulate",
+    "performance": 1,
+    "accessibility": 1,
+    "metrics": {
+      "first-contentful-paint": 1053.607,
+      "largest-contentful-paint": 1053.607,
+      "cumulative-layout-shift": 0.0001620712553078456,
+      "total-blocking-time": 48.5,
+      "speed-index": 2284.5714419999467
+    },
+    "warnings": []
+  }
+]

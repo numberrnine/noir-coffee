@@ -1,0 +1,852 @@
+{
+  "items": [
+    {
+      "id": "espresso",
+      "category": "espressoBar",
+      "name": {
+        "ru": "Эспрессо",
+        "en": "Espresso"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. single espresso low crema in tiny ivory demitasse and saucer, close angle",
+      "sheet": 0,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/espresso-bar/espresso.webp",
+      "thumb": "/images/menu/espresso-bar/espresso-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Эспрессо · эспрессо-бар",
+        "en": "Espresso · NOIR"
+      }
+    },
+    {
+      "id": "double-espresso",
+      "category": "espressoBar",
+      "name": {
+        "ru": "Двойной эспрессо",
+        "en": "Double espresso"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. double espresso rich striped crema in larger brown cup seen overhead",
+      "sheet": 1,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/espresso-bar/double-espresso.webp",
+      "thumb": "/images/menu/espresso-bar/double-espresso-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Двойной эспрессо · эспрессо-бар",
+        "en": "Double espresso · NOIR"
+      }
+    },
+    {
+      "id": "americano",
+      "category": "espressoBar",
+      "name": {
+        "ru": "Американо",
+        "en": "Americano"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. black americano in broad ivory cup, reflective surface at angle",
+      "sheet": 1,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/espresso-bar/americano.webp",
+      "thumb": "/images/menu/espresso-bar/americano-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Американо · эспрессо-бар",
+        "en": "Americano · NOIR"
+      }
+    },
+    {
+      "id": "cappuccino",
+      "category": "espressoBar",
+      "name": {
+        "ru": "Капучино",
+        "en": "Cappuccino"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. domed cappuccino in round walnut cup with foam heart",
+      "sheet": 1,
+      "panel": 3,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/espresso-bar/cappuccino.webp",
+      "thumb": "/images/menu/espresso-bar/cappuccino-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Капучино · эспрессо-бар",
+        "en": "Cappuccino · NOIR"
+      }
+    },
+    {
+      "id": "flat-white",
+      "category": "espressoBar",
+      "name": {
+        "ru": "Флэт уайт",
+        "en": "Flat white"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. small flat white in speckled low cup with fine fern latte art from above",
+      "sheet": 1,
+      "panel": 4,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/espresso-bar/flat-white.webp",
+      "thumb": "/images/menu/espresso-bar/flat-white-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Флэт уайт · эспрессо-бар",
+        "en": "Flat white · NOIR"
+      }
+    },
+    {
+      "id": "latte",
+      "category": "espressoBar",
+      "name": {
+        "ru": "Латте",
+        "en": "Latte"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. hot latte in tall handled clear glass with foam cap",
+      "sheet": 2,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/espresso-bar/latte.webp",
+      "thumb": "/images/menu/espresso-bar/latte-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Латте · эспрессо-бар",
+        "en": "Latte · NOIR"
+      }
+    },
+    {
+      "id": "raf",
+      "category": "espressoBar",
+      "name": {
+        "ru": "Раф-кофе",
+        "en": "Raf coffee"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. creamy beige raf coffee in footed glass velvety foam",
+      "sheet": 2,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/espresso-bar/raf.webp",
+      "thumb": "/images/menu/espresso-bar/raf-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Раф-кофе · эспрессо-бар",
+        "en": "Raf coffee · NOIR"
+      }
+    },
+    {
+      "id": "black-velvet",
+      "category": "signature",
+      "name": {
+        "ru": "BLACK VELVET — Чёрный бархат",
+        "en": "BLACK VELVET"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. BLACK VELVET vanilla coffee black ceramic cup pale silky head over dark coffee",
+      "sheet": 2,
+      "panel": 3,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/signature/black-velvet.webp",
+      "thumb": "/images/menu/signature/black-velvet-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "BLACK VELVET — Чёрный бархат · авторский напиток",
+        "en": "BLACK VELVET · NOIR"
+      }
+    },
+    {
+      "id": "pistachio-cloud",
+      "category": "signature",
+      "name": {
+        "ru": "PISTACHIO CLOUD — Фисташковое облако",
+        "en": "PISTACHIO CLOUD"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. PISTACHIO CLOUD pale pistachio green milky espresso in clear low glass with airy pale green foam",
+      "sheet": 0,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/signature/pistachio-cloud.webp",
+      "thumb": "/images/menu/signature/pistachio-cloud-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "PISTACHIO CLOUD — Фисташковое облако · авторский напиток",
+        "en": "PISTACHIO CLOUD · NOIR"
+      }
+    },
+    {
+      "id": "noir-tonic",
+      "category": "signature",
+      "name": {
+        "ru": "NOIR TONIC — Нуар тоник",
+        "en": "NOIR TONIC"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. NOIR TONIC clear sparkling tonic topped by dark espresso and ice with twist of citrus",
+      "sheet": 2,
+      "panel": 4,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/signature/noir-tonic.webp",
+      "thumb": "/images/menu/signature/noir-tonic-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "NOIR TONIC — Нуар тоник · авторский напиток",
+        "en": "NOIR TONIC · NOIR"
+      }
+    },
+    {
+      "id": "midnight",
+      "category": "signature",
+      "name": {
+        "ru": "MIDNIGHT — Полночь",
+        "en": "MIDNIGHT"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. MIDNIGHT rich dark chocolate coffee in charcoal cup dark glossy crema",
+      "sheet": 3,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/signature/midnight.webp",
+      "thumb": "/images/menu/signature/midnight-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "MIDNIGHT — Полночь · авторский напиток",
+        "en": "MIDNIGHT · NOIR"
+      }
+    },
+    {
+      "id": "cold-brew",
+      "category": "coldBrew",
+      "name": {
+        "ru": "Колд брю",
+        "en": "Cold brew"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. cold brew translucent ruby brown black coffee in tapered carafe glass no ice",
+      "sheet": 3,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/cold-brew/cold-brew.webp",
+      "thumb": "/images/menu/cold-brew/cold-brew-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Колд брю · холодный кофе",
+        "en": "Cold brew · NOIR"
+      }
+    },
+    {
+      "id": "iced-americano",
+      "category": "coldBrew",
+      "name": {
+        "ru": "Айс американо",
+        "en": "Iced americano"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. iced americano tall black coffee with large ice cubes",
+      "sheet": 3,
+      "panel": 3,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/cold-brew/iced-americano.webp",
+      "thumb": "/images/menu/cold-brew/iced-americano-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Айс американо · холодный кофе",
+        "en": "Iced americano · NOIR"
+      }
+    },
+    {
+      "id": "iced-latte",
+      "category": "coldBrew",
+      "name": {
+        "ru": "Айс латте",
+        "en": "Iced latte"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. iced latte tall straight tumbler with milk swirling into brown coffee over ice",
+      "sheet": 3,
+      "panel": 4,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/cold-brew/iced-latte.webp",
+      "thumb": "/images/menu/cold-brew/iced-latte-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Айс латте · холодный кофе",
+        "en": "Iced latte · NOIR"
+      }
+    },
+    {
+      "id": "iced-vanilla-latte",
+      "category": "coldBrew",
+      "name": {
+        "ru": "Айс ванильный латте",
+        "en": "Iced vanilla latte"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. iced vanilla latte creamy beige iced coffee in ribbed glass vanilla pod beside it",
+      "sheet": 4,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/cold-brew/iced-vanilla-latte.webp",
+      "thumb": "/images/menu/cold-brew/iced-vanilla-latte-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Айс ванильный латте · холодный кофе",
+        "en": "Iced vanilla latte · NOIR"
+      }
+    },
+    {
+      "id": "iced-pistachio",
+      "category": "coldBrew",
+      "name": {
+        "ru": "Айс фисташка",
+        "en": "Iced pistachio"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. iced pistachio pale green milk with large ice cubes in rounded tumbler",
+      "sheet": 4,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/cold-brew/iced-pistachio.webp",
+      "thumb": "/images/menu/cold-brew/iced-pistachio-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Айс фисташка · холодный кофе",
+        "en": "Iced pistachio · NOIR"
+      }
+    },
+    {
+      "id": "matcha",
+      "category": "matchaTea",
+      "name": {
+        "ru": "Матча",
+        "en": "Matcha"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. pure whisked deep emerald matcha in dark chawan bamboo whisk beside",
+      "sheet": 4,
+      "panel": 3,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/matcha-tea/matcha.webp",
+      "thumb": "/images/menu/matcha-tea/matcha-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Матча · матча и чай",
+        "en": "Matcha · NOIR"
+      }
+    },
+    {
+      "id": "matcha-latte",
+      "category": "matchaTea",
+      "name": {
+        "ru": "Матча латте",
+        "en": "Matcha latte"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. hot milky green matcha latte white ceramic with white rosetta",
+      "sheet": 4,
+      "panel": 4,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/matcha-tea/matcha-latte.webp",
+      "thumb": "/images/menu/matcha-tea/matcha-latte-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Матча латте · матча и чай",
+        "en": "Matcha latte · NOIR"
+      }
+    },
+    {
+      "id": "iced-matcha",
+      "category": "matchaTea",
+      "name": {
+        "ru": "Айс матча",
+        "en": "Iced matcha"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. iced pure vivid green matcha water in clear glass over ice",
+      "sheet": 5,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/matcha-tea/iced-matcha.webp",
+      "thumb": "/images/menu/matcha-tea/iced-matcha-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Айс матча · матча и чай",
+        "en": "Iced matcha · NOIR"
+      }
+    },
+    {
+      "id": "iced-matcha-latte",
+      "category": "matchaTea",
+      "name": {
+        "ru": "Айс матча латте",
+        "en": "Iced matcha latte"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. iced matcha latte distinct green over white milk on ice",
+      "sheet": 5,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/matcha-tea/iced-matcha-latte.webp",
+      "thumb": "/images/menu/matcha-tea/iced-matcha-latte-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Айс матча латте · матча и чай",
+        "en": "Iced matcha latte · NOIR"
+      }
+    },
+    {
+      "id": "sencha",
+      "category": "matchaTea",
+      "name": {
+        "ru": "Сенча",
+        "en": "Sencha"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. sencha translucent yellow green tea porcelain yunomi loose green leaves beside",
+      "sheet": 5,
+      "panel": 3,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/matcha-tea/sencha.webp",
+      "thumb": "/images/menu/matcha-tea/sencha-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Сенча · матча и чай",
+        "en": "Sencha · NOIR"
+      }
+    },
+    {
+      "id": "jasmine-tea",
+      "category": "matchaTea",
+      "name": {
+        "ru": "Жасминовый чай",
+        "en": "Jasmine tea"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. pale gold jasmine tea in glass cup jasmine flowers beside",
+      "sheet": 5,
+      "panel": 4,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/matcha-tea/jasmine-tea.webp",
+      "thumb": "/images/menu/matcha-tea/jasmine-tea-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Жасминовый чай · матча и чай",
+        "en": "Jasmine tea · NOIR"
+      }
+    },
+    {
+      "id": "black-tea",
+      "category": "matchaTea",
+      "name": {
+        "ru": "Чёрный чай",
+        "en": "Black tea"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. clear mahogany black tea ivory thin rimmed cup with saucer",
+      "sheet": 6,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/matcha-tea/black-tea.webp",
+      "thumb": "/images/menu/matcha-tea/black-tea-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Чёрный чай · матча и чай",
+        "en": "Black tea · NOIR"
+      }
+    },
+    {
+      "id": "berry-tea",
+      "category": "matchaTea",
+      "name": {
+        "ru": "Ягодный чай",
+        "en": "Berry tea"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. ruby berry tea in glass mug berries beside",
+      "sheet": 6,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/matcha-tea/berry-tea.webp",
+      "thumb": "/images/menu/matcha-tea/berry-tea-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Ягодный чай · матча и чай",
+        "en": "Berry tea · NOIR"
+      }
+    },
+    {
+      "id": "basque-cheesecake",
+      "category": "desserts",
+      "name": {
+        "ru": "Баскский чизкейк",
+        "en": "Basque cheesecake"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. single wedge Basque cheesecake deeply caramelized top tender cream crumb on stoneware",
+      "sheet": 0,
+      "panel": 3,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/desserts/basque-cheesecake.webp",
+      "thumb": "/images/menu/desserts/basque-cheesecake-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Баскский чизкейк · десерт",
+        "en": "Basque cheesecake · NOIR"
+      }
+    },
+    {
+      "id": "chocolate-tart",
+      "category": "desserts",
+      "name": {
+        "ru": "Тарт с тёмным шоколадом",
+        "en": "Dark chocolate tart"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. dark chocolate ganache tart wedge in thin cocoa shell",
+      "sheet": 6,
+      "panel": 3,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/desserts/chocolate-tart.webp",
+      "thumb": "/images/menu/desserts/chocolate-tart-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Тарт с тёмным шоколадом · десерт",
+        "en": "Dark chocolate tart · NOIR"
+      }
+    },
+    {
+      "id": "pistachio-tiramisu",
+      "category": "desserts",
+      "name": {
+        "ru": "Фисташковый тирамису",
+        "en": "Pistachio tiramisu"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. layered pistachio tiramisu green crumb dusted square",
+      "sheet": 6,
+      "panel": 4,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/desserts/pistachio-tiramisu.webp",
+      "thumb": "/images/menu/desserts/pistachio-tiramisu-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Фисташковый тирамису · десерт",
+        "en": "Pistachio tiramisu · NOIR"
+      }
+    },
+    {
+      "id": "brownie",
+      "category": "desserts",
+      "name": {
+        "ru": "Брауни",
+        "en": "Brownie"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. dense dark square brownie crackled crust",
+      "sheet": 7,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/desserts/brownie.webp",
+      "thumb": "/images/menu/desserts/brownie-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Брауни · десерт",
+        "en": "Brownie · NOIR"
+      }
+    },
+    {
+      "id": "croissant",
+      "category": "bakery",
+      "name": {
+        "ru": "Классический круассан",
+        "en": "Classic croissant"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. single classic curved flaky butter croissant",
+      "sheet": 7,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/bakery/croissant.webp",
+      "thumb": "/images/menu/bakery/croissant-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Классический круассан · выпечка",
+        "en": "Classic croissant · NOIR"
+      }
+    },
+    {
+      "id": "almond-croissant",
+      "category": "bakery",
+      "name": {
+        "ru": "Миндальный круассан",
+        "en": "Almond croissant"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. golden almond croissant covered in sliced almonds",
+      "sheet": 7,
+      "panel": 3,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/bakery/almond-croissant.webp",
+      "thumb": "/images/menu/bakery/almond-croissant-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Миндальный круассан · выпечка",
+        "en": "Almond croissant · NOIR"
+      }
+    },
+    {
+      "id": "pistachio-croissant",
+      "category": "bakery",
+      "name": {
+        "ru": "Фисташковый круассан",
+        "en": "Pistachio croissant"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. croissant cut open revealing green pistachio filling and nuts",
+      "sheet": 7,
+      "panel": 4,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/bakery/pistachio-croissant.webp",
+      "thumb": "/images/menu/bakery/pistachio-croissant-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Фисташковый круассан · выпечка",
+        "en": "Pistachio croissant · NOIR"
+      }
+    },
+    {
+      "id": "cinnamon-roll",
+      "category": "bakery",
+      "name": {
+        "ru": "Синнабон",
+        "en": "Cinnamon roll"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. single cinnamon roll visible spiral cinnamon",
+      "sheet": 8,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/bakery/cinnamon-roll.webp",
+      "thumb": "/images/menu/bakery/cinnamon-roll-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Синнабон · выпечка",
+        "en": "Cinnamon roll · NOIR"
+      }
+    },
+    {
+      "id": "avocado-toast",
+      "category": "breakfast",
+      "name": {
+        "ru": "Тост с авокадо",
+        "en": "Avocado toast"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. avocado toast fan of sliced avocado and microgreens on grilled sourdough",
+      "sheet": 0,
+      "panel": 4,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/breakfast/avocado-toast.webp",
+      "thumb": "/images/menu/breakfast/avocado-toast-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Тост с авокадо · завтрак",
+        "en": "Avocado toast · NOIR"
+      }
+    },
+    {
+      "id": "noir-croissant",
+      "category": "breakfast",
+      "name": {
+        "ru": "Круассан NOIR",
+        "en": "NOIR croissant"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. croissant sandwich turkey cheese lettuce cream sauce cut side view",
+      "sheet": 8,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/breakfast/noir-croissant.webp",
+      "thumb": "/images/menu/breakfast/noir-croissant-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Круассан NOIR · завтрак",
+        "en": "NOIR croissant · NOIR"
+      }
+    },
+    {
+      "id": "french-toast",
+      "category": "breakfast",
+      "name": {
+        "ru": "Френч-тост",
+        "en": "French toast"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. thick buttery golden caramelized french toast",
+      "sheet": 8,
+      "panel": 3,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/breakfast/french-toast.webp",
+      "thumb": "/images/menu/breakfast/french-toast-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Френч-тост · завтрак",
+        "en": "French toast · NOIR"
+      }
+    },
+    {
+      "id": "granola",
+      "category": "breakfast",
+      "name": {
+        "ru": "Гранола-боул",
+        "en": "Granola bowl"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. granola bowl yogurt fresh fruit overhead",
+      "sheet": 8,
+      "panel": 4,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/breakfast/granola.webp",
+      "thumb": "/images/menu/breakfast/granola-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Гранола-боул · завтрак",
+        "en": "Granola bowl · NOIR"
+      }
+    },
+    {
+      "id": "oatmeal",
+      "category": "breakfast",
+      "name": {
+        "ru": "Сливочная овсянка",
+        "en": "Creamy oatmeal"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. bowl of soft creamy oatmeal with visible oat texture spoon",
+      "sheet": 9,
+      "panel": 1,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/breakfast/oatmeal.webp",
+      "thumb": "/images/menu/breakfast/oatmeal-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Сливочная овсянка · завтрак",
+        "en": "Creamy oatmeal · NOIR"
+      }
+    },
+    {
+      "id": "syrniki",
+      "category": "breakfast",
+      "name": {
+        "ru": "Сырники",
+        "en": "Syrniki"
+      },
+      "prompt": "One 4:5 commercial photograph, centered subject. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. three golden round thick cottage cheese pancakes syrniki",
+      "sheet": 9,
+      "panel": 2,
+      "negative": "No words, watermark, logo, distorted ware, artificial shine, wrong ingredients, excessive blur",
+      "file": "/images/menu/breakfast/syrniki.webp",
+      "thumb": "/images/menu/breakfast/syrniki-288.webp",
+      "source": "OpenAI ImageGen · NOIR",
+      "license": "OpenAI Terms of Use, Output · https://openai.com/policies/terms-of-use/",
+      "generation": "generated",
+      "review": "visual pass",
+      "alt": {
+        "ru": "Сырники · завтрак",
+        "en": "Syrniki · NOIR"
+      }
+    }
+  ],
+  "sheets": [
+    "High resolution PORTRAIT 4:5 contact sheet of FOUR DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2x2 grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: single espresso low crema in tiny ivory demitasse and saucer, close angle; PISTACHIO CLOUD pale pistachio green milky espresso in clear low glass with airy pale green foam; single wedge Basque cheesecake deeply caramelized top tender cream crumb on stoneware; avocado toast fan of sliced avocado and microgreens on grilled sourdough",
+    "High resolution PORTRAIT 4:5 contact sheet of FOUR DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2x2 grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: double espresso rich striped crema in larger brown cup seen overhead; black americano in broad ivory cup, reflective surface at angle; domed cappuccino in round walnut cup with foam heart; small flat white in speckled low cup with fine fern latte art from above",
+    "High resolution PORTRAIT 4:5 contact sheet of FOUR DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2x2 grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: hot latte in tall handled clear glass with foam cap; creamy beige raf coffee in footed glass velvety foam; BLACK VELVET vanilla coffee black ceramic cup pale silky head over dark coffee; NOIR TONIC clear sparkling tonic topped by dark espresso and ice with twist of citrus",
+    "High resolution PORTRAIT 4:5 contact sheet of FOUR DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2x2 grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: MIDNIGHT rich dark chocolate coffee in charcoal cup dark glossy crema; cold brew translucent ruby brown black coffee in tapered carafe glass no ice; iced americano tall black coffee with large ice cubes; iced latte tall straight tumbler with milk swirling into brown coffee over ice",
+    "High resolution PORTRAIT 4:5 contact sheet of FOUR DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2x2 grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: iced vanilla latte creamy beige iced coffee in ribbed glass vanilla pod beside it; iced pistachio pale green milk with large ice cubes in rounded tumbler; pure whisked deep emerald matcha in dark chawan bamboo whisk beside; hot milky green matcha latte white ceramic with white rosetta",
+    "High resolution PORTRAIT 4:5 contact sheet of FOUR DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2x2 grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: iced pure vivid green matcha water in clear glass over ice; iced matcha latte distinct green over white milk on ice; sencha translucent yellow green tea porcelain yunomi loose green leaves beside; pale gold jasmine tea in glass cup jasmine flowers beside",
+    "High resolution PORTRAIT 4:5 contact sheet of FOUR DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2x2 grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: clear mahogany black tea ivory thin rimmed cup with saucer; ruby berry tea in glass mug berries beside; dark chocolate ganache tart wedge in thin cocoa shell; layered pistachio tiramisu green crumb dusted square",
+    "High resolution PORTRAIT 4:5 contact sheet of FOUR DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2x2 grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: dense dark square brownie crackled crust; single classic curved flaky butter croissant; golden almond croissant covered in sliced almonds; croissant cut open revealing green pistachio filling and nuts",
+    "High resolution PORTRAIT 4:5 contact sheet of FOUR DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2x2 grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: single cinnamon roll visible spiral cinnamon; croissant sandwich turkey cheese lettuce cream sauce cut side view; thick buttery golden caramelized french toast; granola bowl yogurt fresh fruit overhead",
+    "High resolution LANDSCAPE 8:5 contact sheet of TWO DISTINCT independent luxury commercial café photographs, edge-to-edge exact 2 columns one row grid, seams at 50%, no gaps. Each photo portrait 4:5, entire single subject centered with breathing room 15%, no crossing panels. Same moody walnut wood or warm limestone, oatmeal linen details, artisan ceramics, directional late afternoon window light from left, cinematic soft deep shadows, realistic textures and proportions, restrained warm neutrals, editorial 70mm film, crisp focus. NO words, labels, borders, logos, watermark, people, plastic gloss or extra dishes. In reading order: bowl of soft creamy oatmeal with visible oat texture spoon; three golden round thick cottage cheese pancakes syrniki"
+  ]
+}
