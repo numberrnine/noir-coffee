@@ -15,7 +15,8 @@ export function TextAnimate({ children, delay = 0 }) {
         types: 'words',
         wordClass: 'verse-word',
       })
-      const { hidden, visible } = blurVariants('3px', 0.38)
+      const blur = matchMedia('(max-width: 767px)').matches ? '1px' : '3px'
+      const { hidden, visible } = blurVariants(blur, 0.38)
       gsap.fromTo(
         split.words,
         { ...hidden, yPercent: 42 },
