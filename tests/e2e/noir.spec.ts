@@ -285,3 +285,33 @@ test('hero motion completes and reduced motion restores readable text', async ({
   await page.locator('.choices a').first().click()
   await expect(page).toHaveURL('/menu')
 })
+
+test('Magic UI tracks menu scroll and fades gallery photos', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' })
+  await page.goto('/menu')
+  const line = page.locator('[data-magic-ui="scroll-progress"]')
+  await expect(line).toBeAttached()
+  const width = () => line.evaluate(el => el.getBoundingClientRect().width / innerWidth)
+  await expect.poll(width).toBeLessThan(0.01)
+  await page.evaluate(() => window.scrollTo({
+    top: (document.documentElement.scrollHeight - innerHeight) / 2,
+    behavior: 'instant',
+  }))
+  await expect.poll(width).toBeCloseTo(0.5, 1)
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await expect(line).toBeHidden()
+  await page.locator('.toggle').click()
+  await page.locator('header dialog nav a[href="/gallery"]').click()
+  await expect(line).toHaveCount(0)
+  await page.emulateMedia({ reducedMotion: 'no-preference' })
+  await page.locator('.mosaic button').first().click()
+  const image = page.locator('.viewer [data-magic-ui="blur-fade"]')
+  await expect(image).toBeVisible()
+  await page.keyboard.press('ArrowRight')
+  await expect(image).toHaveAttribute('src', '/machine.webp')
+  await expect(image).toHaveCSS('opacity', '1')
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.keyboard.press('ArrowLeft')
+  await expect(image).toHaveAttribute('src', '/room.webp')
+  await expect(image).toHaveCSS('filter', 'none')
+})

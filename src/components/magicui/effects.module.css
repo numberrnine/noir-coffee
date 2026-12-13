@@ -1,0 +1,19 @@
+.progress {
+  position: fixed;
+  inset: env(safe-area-inset-top, 0px) 0 auto;
+  height: 2px;
+  background: var(--button);
+  transform-origin: left;
+  pointer-events: none;
+  z-index: 21;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress {
+    display: none;
+  }
+  .photo {
+    filter: none !important;
+    opacity: 1 !important;
+  }
+}

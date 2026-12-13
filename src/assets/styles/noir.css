@@ -527,8 +527,7 @@ button:active {
     animation: slide var(--standard) var(--curve);
   }
   dialog[open]::backdrop,
-  .viewer[open],
-  .viewer img {
+  .viewer[open] {
     animation: fade var(--standard) var(--curve);
   }
   @keyframes slide {

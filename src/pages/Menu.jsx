@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { useLanguage } from '../features/i18n'
 import PageMeta from '../components/ui/PageMeta'
 import { categories, categoryLabels, menuItems } from '../data/menu'
@@ -6,6 +6,8 @@ import { useLayoutEffect, useRef } from 'react'
 import { ensureGsap } from '../features/animations/gsapSetup'
 import { timing } from '../features/animations/Editorial'
 import styles from './Collection.module.css'
+const ScrollProgress = lazy(() => import('../components/magicui/ScrollProgress'))
+
 export default function Menu() {
   const { lang, t } = useLanguage(),
     ru = lang === 'ru'
@@ -34,6 +36,9 @@ export default function Menu() {
     .sort((a, b) => Number(b.featured) - Number(a.featured))
   return (
     <section className="catalog">
+      <Suspense fallback={null}>
+        <ScrollProgress />
+      </Suspense>
       <PageMeta title={t('nav.menu')} description={t('footer.disclaimer')} />
       <div className="banner">
         <div>
