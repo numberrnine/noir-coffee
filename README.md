@@ -77,3 +77,17 @@ public/         favicon, social preview and font licenses
 - Contact information and venue details are fictional placeholders.
 - Menu prices remain unpublished rather than invented.
 - Product-specific food photography remains to be produced.
+
+## Playwright QA
+
+Use Node 22 or newer. Run `npm ci`, then `npm run test:install` once per Playwright version. On Linux, install OS dependencies too with `npx playwright install --with-deps chromium firefox webkit`.
+
+- `npm test` runs the Node tests and browser suite.
+- `npm run test:unit` checks the hours and local calendar.
+- `npm run test:e2e` builds the app and starts Vite Preview at 127.0.0.1:4173. Keep this port free.
+- `npm run test:e2e -- --project=webkit-mobile` selects one profile.
+- `npm run test:ui` opens the interactive runner. `npm run test:report` opens the last HTML report.
+
+Each engine covers 1440 × 900 and 390 × 844. Firefox uses a narrow desktop viewport. Chromium and WebKit also emulate mobile touch. These profiles do not replace physical device checks.
+
+GitHub Actions runs on pushes and pull requests. Open the Playwright run and download the artifact for the engine. Reports are in playwright-report, failure screenshots and traces in test-results. After extracting the artifact open the trace with `npx playwright show-trace path/to/trace.zip`. Artifacts expire after 14 days. Tests use synthetic data and a local build only.
