@@ -20,7 +20,7 @@
 .mast.solid {
   background: #0c0a09f5;
 }
-.word {
+.mast .word {
   font: 400 36px/44px var(--font-logo);
   letter-spacing: -0.04em;
 }
@@ -281,7 +281,7 @@ p.note,
   .mast > .lang-switcher {
     display: none;
   }
-  .word {
+  .mast .word {
     font-size: 29px;
   }
   .split {
@@ -932,3 +932,8 @@ small {
     padding: 26px var(--gutter) max(22px, env(safe-area-inset-bottom));
   }
 }
+.mast dialog nav a.active{text-decoration:none}
+.mast dialog nav a.active span{color:var(--text)}
+.mast dialog nav a:not(.active){color:var(--secondary)}
+.mast dialog nav a:hover,.mast dialog nav a:focus-visible{color:var(--text)}
+@media(max-width:700px){.mast dialog{padding-top:max(26px,env(safe-area-inset-top))}}

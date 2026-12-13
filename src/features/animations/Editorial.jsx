@@ -78,7 +78,7 @@ export function Line({ children }) {
   useLayoutEffect(() => {
     const media = ensureGsap().gsap.matchMedia()
     media.add('(prefers-reduced-motion: no-preference)', () => {
-      const split = new SplitType(ref.current, { types: 'words' })
+      const split = new SplitType(ref.current, { types: 'words', wordClass: 'verse-word' })
       const tween = ensureGsap().gsap.from(split.words, {
         opacity: 0.24,
         yPercent: 112,
@@ -95,7 +95,7 @@ export function Line({ children }) {
     return () => media.revert()
   }, [children])
   return (
-    <span className="verse" aria-label={children} ref={ref}>
+    <span className="verse" aria-hidden="true" ref={ref}>
       {children}
     </span>
   )
