@@ -9,7 +9,7 @@
 
 .main {
   flex: 1;
-  padding-top: var(--header-height);
+  padding-top: 0;
 }
 
 /* ---------- PageTitle (глобальный слой, используется <PageTitle/>) ---------- */
